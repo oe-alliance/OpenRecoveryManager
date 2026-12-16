@@ -1,0 +1,1586 @@
+# Italian translation of ORM.
+# This file is distributed under the same license as the ORM package.
+# Lululla, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ORM\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-25 09:55+0000\n"
+"PO-Revision-Date: 2026-12-16 12:00+0100\n"
+"Last-Translator: OE-Alliance Open Recovery Manager contributors\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/main.c
+msgid "STARTED FROM THE CONSOLE"
+msgstr "AVVIATO DALLA CONSOLE"
+
+#: src/main.c
+msgid "Enigma2 is stopped"
+msgstr "Enigma2 è fermo"
+
+#: src/main.c
+msgid ""
+"Recovery Manager runs from a console session. After it ends, Enigma2 can be "
+"started again with init 3."
+msgstr ""
+"Recovery Manager è in esecuzione da una sessione console. Al termine, "
+"Enigma2 può essere riavviato con init 3."
+
+#: src/main.c
+msgid "OPENED FROM THE MENU"
+msgstr "APERTO DAL MENU"
+
+#: src/main.c
+msgid "Enigma2 is paused"
+msgstr "Enigma2 è in pausa"
+
+#: src/main.c
+msgid ""
+"Recovery Manager was opened from the menu. After it ends, Enigma2 starts "
+"again on its own."
+msgstr ""
+"Recovery Manager è stato aperto dal menu. Al termine, Enigma2 si riavvia "
+"automaticamente."
+
+#: src/main.c
+msgid "ENIGMA2 STOPPED RESPONDING WHILE STARTING"
+msgstr "ENIGMA2 HA SMESSO DI RISPONDERE DURANTE L'AVVIO"
+
+#: src/main.c
+msgid "ENIGMA2 STOPPED WITH A PYTHON ERROR SHORTLY AFTER THE START"
+msgstr "ENIGMA2 SI È FERMATO PER UN ERRORE PYTHON POCO DOPO L'AVVIO"
+
+#: src/main.c
+msgid "ENIGMA2 STOPPED WITH A PYTHON ERROR WHILE STARTING"
+msgstr "ENIGMA2 SI È FERMATO PER UN ERRORE PYTHON DURANTE L'AVVIO"
+
+#: src/main.c
+msgid "ENIGMA2 CRASHED SHORTLY AFTER THE START"
+msgstr "ENIGMA2 È ANDATO IN CRASH POCO DOPO L'AVVIO"
+
+#: src/main.c
+msgid "ENIGMA2 CRASHED WHILE STARTING"
+msgstr "ENIGMA2 È ANDATO IN CRASH DURANTE L'AVVIO"
+
+#: src/main.c
+#, c-format
+msgid "Signal %s"
+msgstr "Segnale %s"
+
+#: src/main.c
+#, c-format
+msgid "Last step: %s"
+msgstr "Ultimo passaggio: %s"
+
+#: src/main.c src/crash.c
+msgid "unknown"
+msgstr "sconosciuto"
+
+#: src/main.c
+#, c-format
+msgid "Cause: Enigma2 itself, %s is missing"
+msgstr "Causa: Enigma2 stesso, manca %s"
+
+#: src/main.c src/ui.c
+#, c-format
+msgid "%s (current)"
+msgstr "%s (attuale)"
+
+#: src/main.c
+#, c-format
+msgid "Crash logs (%d)"
+msgstr "Log dei crash (%d)"
+
+#: src/main.c
+msgid "Date"
+msgstr "Data"
+
+#: src/main.c
+msgid "File"
+msgstr "File"
+
+#: src/main.c src/flash.c src/files.c
+msgid "Size"
+msgstr "Dimensione"
+
+#: src/main.c src/reset.c src/flash.c src/backup.c src/files.c src/crash.c
+#: src/console.c src/slots.c src/plugins.c src/about.c src/language.c
+#: src/viewer.c
+msgid "Select"
+msgstr "Seleziona"
+
+#: src/main.c
+msgid "Show"
+msgstr "Mostra"
+
+#: src/main.c src/flash.c src/files.c src/plugins.c src/repair.c src/about.c
+#: src/language.c src/ui.c
+msgid "Back"
+msgstr "Indietro"
+
+#: src/main.c
+msgid "Which crash log should be shown? The newest is at the top."
+msgstr "Quale log dei crash vuoi vedere? Il più recente è in cima."
+
+#: src/main.c
+#, c-format
+msgid "Crash log, %s (%d line)"
+msgid_plural "Crash log, %s (%d lines)"
+msgstr[0] "Log del crash, %s (%d riga)"
+msgstr[1] "Log del crash, %s (%d righe)"
+
+#: src/main.c
+msgid "none"
+msgstr "nessuno"
+
+#: src/main.c
+#, c-format
+msgid "Socket log (%d line)"
+msgid_plural "Socket log (%d lines)"
+msgstr[0] "Log del socket (%d riga)"
+msgstr[1] "Log del socket (%d righe)"
+
+#: src/main.c
+msgid "Time"
+msgstr "Tempo"
+
+#: src/main.c
+msgid "Duration"
+msgstr "Durata"
+
+#: src/main.c
+msgid "Message"
+msgstr "Messaggio"
+
+#: src/main.c src/flash.c src/repair.c src/update.c src/about.c src/viewer.c
+msgid "Scroll"
+msgstr "Scorri"
+
+#: src/main.c
+msgid "Switch log"
+msgstr "Cambia log"
+
+#: src/main.c
+msgid "Socket log"
+msgstr "Log del socket"
+
+#: src/main.c src/remote.c src/reset.c src/flash.c src/backup.c src/crash.c
+#: src/slots.c src/plugins.c src/update.c src/viewer.c
+msgid "Menu"
+msgstr "Menu"
+
+#: src/main.c
+msgid "Crash log"
+msgstr "Log del crash"
+
+#: src/main.c
+msgid "There is no log of the last start."
+msgstr "Non c'è alcun log dell'ultimo avvio."
+
+#: src/main.c
+msgid "There is no crash log."
+msgstr "Non c'è alcun log dei crash."
+
+#: src/main.c
+msgid "Restart Enigma2"
+msgstr "Riavvia Enigma2"
+
+#: src/main.c
+msgid "Show crash log"
+msgstr "Mostra log del crash"
+
+#: src/main.c
+msgid "Send crash report"
+msgstr "Invia segnalazione crash"
+
+#: src/main.c src/plugins.c
+msgid "Repair Enigma2"
+msgstr "Ripara Enigma2"
+
+#: src/main.c src/update.c
+msgid "Software update"
+msgstr "Aggiornamento software"
+
+#: src/main.c src/reset.c
+msgid "Reset settings"
+msgstr "Ripristina impostazioni"
+
+#: src/main.c src/backup.c
+msgid "Back up image"
+msgstr "Backup immagine"
+
+#: src/main.c src/flash.c
+msgid "Flash online/local"
+msgstr "Flash online/locale"
+
+#: src/main.c src/slots.c
+msgid "Boot another slot"
+msgstr "Avvia un altro slot"
+
+#: src/main.c
+msgid ""
+"Starts Enigma2 again. If a plugin or a file of a skin keeps it from "
+"starting, repair Enigma2 first. You can disable faulty plugins and install "
+"Enigma2 again."
+msgstr ""
+"Riavvia Enigma2. Se un plugin o un file di una skin ne impedisce l'avvio, "
+"ripara prima Enigma2. Puoi disattivare i plugin difettosi e reinstallare "
+"Enigma2."
+
+#: src/main.c
+msgid ""
+"Shows the newest crash log of Enigma2. BLUE shows the steps of the last "
+"start."
+msgstr ""
+"Mostra il log dei crash più recente di Enigma2. BLU mostra i passaggi "
+"dell'ultimo avvio."
+
+#: src/main.c
+msgid ""
+"Restores the original files of Enigma2 and keeps it from loading a plugin, "
+"temporarily or permanently. A plugin that caused problems at the last start "
+"is marked and chosen at first. The settings stay."
+msgstr ""
+"Ripristina i file originali di Enigma2 e impedisce il caricamento di un "
+"plugin, temporaneamente o in modo permanente. Un plugin che ha causato "
+"problemi all'ultimo avvio viene evidenziato e preselezionato. Le "
+"impostazioni restano invariate."
+
+#: src/main.c
+msgid ""
+"Installs the latest updates for your receiver. You see the list and confirm "
+"before anything is installed."
+msgstr ""
+"Installa gli ultimi aggiornamenti per il tuo ricevitore. Vedi l'elenco e "
+"confermi prima che venga installato qualcosa."
+
+#: src/main.c
+msgid ""
+"Resets the skin, the settings or all of Enigma2 to the state of a new "
+"installation. Your old settings are moved aside, so nothing is deleted for "
+"good."
+msgstr ""
+"Riporta la skin, le impostazioni o tutto Enigma2 allo stato di una nuova "
+"installazione. Le vecchie impostazioni vengono messe da parte, quindi nulla "
+"viene eliminato definitivamente."
+
+#: src/main.c
+msgid ""
+"Saves the running image as a zip file on a USB stick or hard disk, so it can "
+"be flashed again later."
+msgstr ""
+"Salva l'immagine in uso come file zip su una chiavetta USB o un disco fisso, "
+"così da poterla flashare di nuovo in seguito."
+
+#: src/main.c
+msgid ""
+"Flashes an image into the running slot, from the feed of the running "
+"distribution or from the media. A check with ofgwrite tests the image before "
+"anything is written."
+msgstr ""
+"Flasha un'immagine nello slot in uso, dal feed della distribuzione in uso o "
+"da un supporto. Un controllo con ofgwrite verifica l'immagine prima di "
+"scrivere qualsiasi cosa."
+
+#: src/main.c
+msgid "Restarts the receiver with the image of another slot."
+msgstr "Riavvia il ricevitore con l'immagine di un altro slot."
+
+#: src/main.c
+msgid "Ends the Open Recovery Manager. Enigma2 stays stopped."
+msgstr "Chiude Open Recovery Manager. Enigma2 resta fermo."
+
+#: src/main.c
+#, c-format
+msgid "Newest crash log: %s"
+msgstr "Log del crash più recente: %s"
+
+#. TRANSLATORS: %s is the distribution, e.g. OpenATV.
+#: src/main.c
+#, c-format
+msgid ""
+"Sends the crash report to the %s ticket system, so the developers can find "
+"the error. You see everything before it is sent."
+msgstr ""
+"Invia la segnalazione del crash al sistema di ticket di %s, così gli "
+"sviluppatori possono trovare l'errore. Vedi tutto prima dell'invio."
+
+#: src/main.c
+#, c-format
+msgid "Restart in %d s, any key cancels"
+msgstr "Riavvio tra %d s, un tasto qualsiasi annulla"
+
+#: src/main.c src/language.c
+msgid "Language"
+msgstr "Lingua"
+
+#: src/main.c src/flash.c src/files.c
+msgid "Open"
+msgstr "Apri"
+
+#: src/main.c src/flash.c src/language.c
+msgid "Choose"
+msgstr "Scegli"
+
+#: src/main.c src/remote.c
+msgid "Remote Support"
+msgstr "Assistenza remota"
+
+#: src/main.c src/about.c
+msgid "About"
+msgstr "Informazioni"
+
+#: src/main.c
+msgid "Reboot"
+msgstr "Riavvia"
+
+#: src/main.c
+msgid "Shutdown"
+msgstr "Spegni"
+
+#: src/main.c
+#, c-format
+msgid ""
+"%s %s (%s)\n"
+"%s %s, build %s (%s)\n"
+"Enigma2 revision %s"
+msgstr ""
+"%s %s (%s)\n"
+"%s %s, build %s (%s)\n"
+"Revisione Enigma2 %s"
+
+#: src/main.c
+msgid "Exit"
+msgstr "Esci"
+
+#: src/remote.c
+msgid ""
+"End the Remote Support session? The supporter can then no longer work on the "
+"receiver."
+msgstr ""
+"Terminare la sessione di assistenza remota? Il tecnico non potrà più "
+"lavorare sul ricevitore."
+
+#: src/remote.c src/flash.c src/backup.c
+msgid "Cancel"
+msgstr "Annulla"
+
+#: src/remote.c
+msgid "Starting the Remote Support session."
+msgstr "Avvio della sessione di assistenza remota."
+
+#: src/remote.c
+msgid "Connecting to the support server, this takes a few seconds."
+msgstr "Connessione al server di assistenza, richiede qualche secondo."
+
+#: src/remote.c
+msgid ""
+"Scan the QR code with your phone and send the link to your supporter from "
+"there."
+msgstr ""
+"Scansiona il codice QR con il telefono e da lì invia il link al tuo tecnico."
+
+#: src/remote.c
+msgid "Send the link below to your supporter or let them scan the QR code."
+msgstr ""
+"Invia il link qui sotto al tuo tecnico oppure fagli scansionare il codice QR."
+
+#: src/remote.c
+msgid ""
+"Approved users can open terminals. Everybody who joins later has to be "
+"approved as well."
+msgstr ""
+"Gli utenti approvati possono aprire terminali. Anche chi si unisce in "
+"seguito deve essere approvato."
+
+#: src/remote.c
+msgid ""
+"When somebody joins the session, you have to approve the access with the "
+"remote control."
+msgstr ""
+"Quando qualcuno si unisce alla sessione, devi approvare l'accesso con il "
+"telecomando."
+
+#: src/remote.c
+msgid "The session keeps running in the menu and ends when Enigma2 starts."
+msgstr "La sessione resta attiva nel menu e termina all'avvio di Enigma2."
+
+#: src/remote.c
+msgid "The session keeps running in the menu and after Enigma2 starts."
+msgstr "La sessione resta attiva nel menu e anche dopo l'avvio di Enigma2."
+
+#: src/remote.c
+msgid "Ending the session..."
+msgstr "Chiusura della sessione..."
+
+#: src/remote.c
+msgid "End session"
+msgstr "Termina sessione"
+
+#: src/remote.c
+msgid ""
+"Do not post the link or a screenshot of it in public forums: everybody who "
+"has it can try to join and sees the terminals until you deny the access."
+msgstr ""
+"Non pubblicare il link o uno screenshot nei forum pubblici: chiunque lo "
+"abbia può tentare di unirsi e vede i terminali finché non neghi l'accesso."
+
+#: src/remote.c
+msgid "Scan with your phone to send the link to your supporter"
+msgstr "Scansiona con il telefono per inviare il link al tuo tecnico"
+
+#: src/remote.c
+msgid "Scan to open the support session"
+msgstr "Scansiona per aprire la sessione di assistenza"
+
+#: src/remote.c
+#, c-format
+msgid ""
+"Users: %s\n"
+"Terminals: %d"
+msgstr ""
+"Utenti: %s\n"
+"Terminali: %d"
+
+#: src/remote.c
+msgid ""
+"Not installed, it goes into RAM until the next restart, the flash stays as "
+"it is. Please wait..."
+msgstr ""
+"Non installato: viene caricato nella RAM fino al prossimo riavvio, la "
+"memoria flash resta invariata. Attendere..."
+
+#: src/remote.c
+msgid "Installing into RAM"
+msgstr "Installazione nella RAM"
+
+#: src/remote.c
+msgid "Remote Support could not be installed."
+msgstr "Impossibile installare l'assistenza remota."
+
+#: src/remote.c
+msgid "Remote Support cannot be started."
+msgstr "Impossibile avviare l'assistenza remota."
+
+#: src/remote.c
+msgid ""
+"Start Remote Support? A supporter can then work on the receiver from the "
+"internet."
+msgstr ""
+"Avviare l'assistenza remota? Un tecnico potrà lavorare sul ricevitore via "
+"internet."
+
+#: src/remote.c
+msgid "The Remote Support session ended."
+msgstr "La sessione di assistenza remota è terminata."
+
+#: src/reset.c
+#, c-format
+msgid "%s cannot be saved: %s"
+msgstr "Impossibile salvare %s: %s"
+
+#: src/reset.c
+#, c-format
+msgid "%s cannot be created: %s"
+msgstr "Impossibile creare %s: %s"
+
+#: src/reset.c
+#, c-format
+msgid "%s cannot be changed: %s"
+msgstr "Impossibile modificare %s: %s"
+
+#: src/reset.c src/plugins.c src/repair.c
+#, c-format
+msgid "%s cannot be moved: %s"
+msgstr "Impossibile spostare %s: %s"
+
+#: src/reset.c
+msgid "Only the skin (all other settings stay)"
+msgstr "Solo la skin (tutte le altre impostazioni restano)"
+
+#: src/reset.c
+msgid "Only the settings (channel lists and timers stay)"
+msgstr "Solo le impostazioni (liste canali e timer restano)"
+
+#: src/reset.c
+msgid "Everything, including channel lists and timers"
+msgstr "Tutto, comprese liste canali e timer"
+
+#: src/reset.c
+#, c-format
+msgid ""
+"What should be reset? After the settings or everything, Enigma2 starts with "
+"the wizard, which offers to restore a backup. The files are kept in a folder "
+"next to %s, the network settings stay."
+msgstr ""
+"Cosa vuoi ripristinare? Dopo il ripristino delle impostazioni o di tutto, "
+"Enigma2 si avvia con la procedura guidata, che propone di ripristinare un "
+"backup. I file vengono conservati in una cartella accanto a %s, le "
+"impostazioni di rete restano."
+
+#: src/reset.c
+msgid "Reset"
+msgstr "Ripristina"
+
+#: src/reset.c
+msgid ""
+"Reset the skin now? Enigma2 then starts with its standard skin, all other "
+"settings stay. Your old settings are kept."
+msgstr ""
+"Ripristinare ora la skin? Enigma2 si avvierà con la skin standard, tutte le "
+"altre impostazioni restano. Le vecchie impostazioni vengono conservate."
+
+#: src/reset.c
+msgid ""
+"Reset the settings now? Your channel lists and timers stay, all other "
+"settings start from the beginning. Your old settings are kept."
+msgstr ""
+"Ripristinare ora le impostazioni? Liste canali e timer restano, tutte le "
+"altre impostazioni ripartono da zero. Le vecchie impostazioni vengono "
+"conservate."
+
+#: src/reset.c
+msgid ""
+"Reset everything now? Enigma2 then starts like new, without channel lists "
+"and timers. Your old files are kept."
+msgstr ""
+"Ripristinare ora tutto? Enigma2 si avvierà come nuovo, senza liste canali e "
+"timer. I vecchi file vengono conservati."
+
+#: src/reset.c
+#, c-format
+msgid "The skin was reset, the old settings are kept in %s."
+msgstr ""
+"La skin è stata ripristinata, le vecchie impostazioni sono conservate in %s."
+
+#: src/reset.c
+#, c-format
+msgid "The settings were reset, the old file is kept in %s."
+msgstr ""
+"Le impostazioni sono state ripristinate, il vecchio file è conservato in %s."
+
+#: src/reset.c
+#, c-format
+msgid "The files of Enigma2 were reset, the old ones are kept in %s."
+msgstr ""
+"I file di Enigma2 sono stati ripristinati, quelli vecchi sono conservati in "
+"%s."
+
+#: src/reset.c
+msgid "Restart Enigma2 in the menu to start with the standard skin."
+msgstr "Riavvia Enigma2 dal menu per partire con la skin standard."
+
+#: src/reset.c
+msgid "Restart Enigma2 in the menu to start with the wizard."
+msgstr "Riavvia Enigma2 dal menu per partire con la procedura guidata."
+
+#: src/flash.c
+msgid "Backup images"
+msgstr "Immagini di backup"
+
+#: src/flash.c
+msgid "Local images"
+msgstr "Immagini locali"
+
+#: src/flash.c
+#, c-format
+msgid "%d image"
+msgid_plural "%d images"
+msgstr[0] "%d immagine"
+msgstr[1] "%d immagini"
+
+#: src/flash.c
+#, c-format
+msgid "Distribution: %s"
+msgstr "Distribuzione: %s"
+
+#: src/flash.c
+msgid "No images found"
+msgstr "Nessuna immagine trovata"
+
+#: src/flash.c
+#, c-format
+msgid "Loading the images of %s."
+msgstr "Caricamento delle immagini di %s."
+
+#: src/flash.c src/backup.c src/files.c src/crash.c src/slots.c src/repair.c
+#: src/update.c src/viewer.c
+msgid "Please wait..."
+msgstr "Attendere..."
+
+#: src/flash.c
+msgid "Looking for images on the media."
+msgstr "Ricerca di immagini sui supporti."
+
+#: src/flash.c
+msgid "Images"
+msgstr "Immagini"
+
+#: src/flash.c
+msgid "Distribution"
+msgstr "Distribuzione"
+
+#: src/flash.c
+msgid "Which distribution should the images come from?"
+msgstr "Da quale distribuzione devono provenire le immagini?"
+
+#: src/flash.c
+#, c-format
+msgid "Downloading %s"
+msgstr "Download di %s"
+
+#: src/flash.c
+#, c-format
+msgid "%lld of %lld MB"
+msgstr "%lld di %lld MB"
+
+#: src/flash.c
+#, c-format
+msgid "%lld MB"
+msgstr "%lld MB"
+
+#: src/flash.c
+#, c-format
+msgid "Unzipping %s"
+msgstr "Estrazione di %s"
+
+#: src/flash.c
+msgid "Check"
+msgstr "Verifica"
+
+#: src/flash.c
+msgid "Please wait, ofgwrite checks the image..."
+msgstr "Attendere, ofgwrite sta verificando l'immagine..."
+
+#: src/flash.c
+msgid "the running image"
+msgstr "l'immagine in uso"
+
+#: src/flash.c
+#, c-format
+msgid "%s (%s on %s), the running image"
+msgstr "%s (%s su %s), l'immagine in uso"
+
+#: src/flash.c
+#, c-format
+msgid "%s (%s), the running image"
+msgstr "%s (%s), l'immagine in uso"
+
+#: src/flash.c
+msgid "Flashing finished, restart the receiver in the menu."
+msgstr "Flash completato, riavvia il ricevitore dal menu."
+
+#: src/flash.c
+#, c-format
+msgid "Flashing failed, see %s."
+msgstr "Flash non riuscito, vedi %s."
+
+#: src/flash.c
+msgid "ofgwrite wrote nothing."
+msgstr "ofgwrite non ha scritto nulla."
+
+#: src/flash.c
+msgid "Flashing"
+msgstr "Flash in corso"
+
+#: src/flash.c
+msgid "flashed too (kernel.img on the Dreamcard)"
+msgstr "flashato anch'esso (kernel.img sulla Dreamcard)"
+
+#: src/flash.c
+msgid "flashed too (kernel.img in /boot)"
+msgstr "flashato anch'esso (kernel.img in /boot)"
+
+#: src/flash.c
+msgid "flashed too, kernel A of all slots"
+msgstr "flashato anch'esso, kernel A di tutti gli slot"
+
+#: src/flash.c
+#, c-format
+msgid "flashed too (%s)"
+msgstr "flashato anch'esso (%s)"
+
+#: src/flash.c
+msgid "flashed too"
+msgstr "flashato anch'esso"
+
+#: src/flash.c
+msgid "stays as it is"
+msgstr "resta invariato"
+
+#: src/flash.c
+msgid "Image"
+msgstr "Immagine"
+
+#: src/flash.c
+msgid "Location"
+msgstr "Posizione"
+
+#: src/flash.c
+msgid "Slot"
+msgstr "Slot"
+
+#: src/flash.c
+msgid "Kernel"
+msgstr "Kernel"
+
+#: src/flash.c
+msgid "Command"
+msgstr "Comando"
+
+#: src/flash.c
+msgid "The check was successful"
+msgstr "Verifica riuscita"
+
+#: src/flash.c
+msgid "The check failed"
+msgstr "Verifica non riuscita"
+
+#: src/flash.c
+msgid "Flash now"
+msgstr "Flasha ora"
+
+#: src/flash.c
+msgid ""
+"Flash the image now? The running image is replaced and the receiver "
+"restarts. Do not switch it off while it flashes."
+msgstr ""
+"Flashare ora l'immagine? L'immagine in uso verrà sostituita e il ricevitore "
+"si riavvierà. Non spegnerlo durante il flash."
+
+#: src/flash.c
+msgid ""
+"Clean flash: all settings are lost, after the restart the most recent backup "
+"can be restored."
+msgstr ""
+"Flash pulito: tutte le impostazioni vanno perse, dopo il riavvio si può "
+"ripristinare il backup più recente."
+
+#: src/flash.c
+msgid ""
+"The check only tests the image and writes nothing. After a successful check, "
+"OK starts flashing."
+msgstr ""
+"La verifica controlla solo l'immagine e non scrive nulla. Dopo una verifica "
+"riuscita, OK avvia il flash."
+
+#: src/flash.c
+#, c-format
+msgid ""
+"There is not enough free space on %s, it needs %lld MB. YELLOW frees up "
+"space."
+msgstr ""
+"Spazio libero insufficiente su %s, servono %lld MB. GIALLO libera spazio."
+
+#: src/flash.c src/backup.c src/files.c
+msgid "Free up space"
+msgstr "Libera spazio"
+
+#: src/flash.c
+#, c-format
+msgid "There is not enough free space on %s, it needs %lld MB."
+msgstr "Spazio libero insufficiente su %s, servono %lld MB."
+
+#: src/flash.c
+msgid "The image could not be downloaded."
+msgstr "Impossibile scaricare l'immagine."
+
+#: src/flash.c
+msgid "The image could not be unzipped or holds no image for ofgwrite."
+msgstr ""
+"Impossibile estrarre l'immagine, oppure non contiene un'immagine per "
+"ofgwrite."
+
+#: src/flash.c
+msgid "Loading the list of distributions."
+msgstr "Caricamento dell'elenco delle distribuzioni."
+
+#: src/flash.c
+msgid "Close"
+msgstr "Chiudi"
+
+#: src/flash.c
+msgid "The chosen image replaces the running image."
+msgstr "L'immagine scelta sostituisce l'immagine in uso."
+
+#: src/flash.c
+#, c-format
+msgid "The chosen image replaces the running image in slot %s (%s on %s)."
+msgstr ""
+"L'immagine scelta sostituisce l'immagine in uso nello slot %s (%s su %s)."
+
+#: src/flash.c
+#, c-format
+msgid "The chosen image replaces the running image in slot %s (%s)."
+msgstr "L'immagine scelta sostituisce l'immagine in uso nello slot %s (%s)."
+
+#: src/flash.c
+#, c-format
+msgid "%s%s Downloaded images are saved on the USB stick (%s/images)."
+msgstr ""
+"%s%s Le immagini scaricate vengono salvate sulla chiavetta USB (%s/images)."
+
+#: src/flash.c
+#, c-format
+msgid "%s%s Downloaded images are saved on the hard disk (%s/images)."
+msgstr ""
+"%s%s Le immagini scaricate vengono salvate sul disco fisso (%s/images)."
+
+#: src/flash.c
+msgid "The images of the distribution could not be loaded. "
+msgstr "Impossibile caricare le immagini della distribuzione. "
+
+#: src/flash.c
+msgid "ofgwrite is not installed, an image cannot be flashed."
+msgstr "ofgwrite non è installato, impossibile flashare un'immagine."
+
+#: src/flash.c
+msgid ""
+"Neither /media/hdd nor /media/usb is mounted, the image needs one of them. "
+"Please attach a USB stick or a hard disk."
+msgstr ""
+"Né /media/hdd né /media/usb sono montati, l'immagine ne richiede uno. "
+"Collega una chiavetta USB o un disco fisso."
+
+#: src/flash.c
+msgid "Looking for the running slot."
+msgstr "Ricerca dello slot in uso."
+
+#: src/backup.c
+#, c-format
+msgid "%s\t%lld MB"
+msgstr "%s\t%lld MB"
+
+#: src/backup.c
+msgid "Medium"
+msgstr "Supporto"
+
+#: src/backup.c
+msgid "Free"
+msgstr "Libero"
+
+#: src/backup.c
+#, c-format
+msgid ""
+"There is not enough free space on any medium. The backup needs about %lld "
+"MB. YELLOW frees up space on the chosen medium."
+msgstr ""
+"Nessun supporto ha spazio libero sufficiente. Il backup richiede circa %lld "
+"MB. GIALLO libera spazio sul supporto scelto."
+
+#: src/backup.c
+#, c-format
+msgid ""
+"Saves the running image as a zip file, which Flash online/local can flash "
+"again. It needs about %lld MB. Where should it be saved?"
+msgstr ""
+"Salva l'immagine in uso come file zip, che Flash online/locale può flashare "
+"di nuovo. Richiede circa %lld MB. Dove vuoi salvarlo?"
+
+#: src/backup.c
+msgid "Back up"
+msgstr "Esegui backup"
+
+#: src/backup.c
+msgid "Cancel the backup? What is done so far is deleted."
+msgstr "Annullare il backup? Quanto fatto finora verrà eliminato."
+
+#: src/backup.c
+msgid "Measuring the running image."
+msgstr "Calcolo della dimensione dell'immagine in uso."
+
+#: src/backup.c
+msgid "No medium is mounted, the backup needs a USB stick or a hard disk."
+msgstr ""
+"Nessun supporto montato, il backup richiede una chiavetta USB o un disco "
+"fisso."
+
+#: src/backup.c
+msgid "The backup cannot be prepared."
+msgstr "Impossibile preparare il backup."
+
+#: src/backup.c src/repair.c src/update.c
+msgid "Please wait, do not switch off the receiver..."
+msgstr "Attendere, non spegnere il ricevitore..."
+
+#: src/backup.c
+#, c-format
+msgid "The backup is saved as %s/images/%s."
+msgstr "Il backup è stato salvato come %s/images/%s."
+
+#: src/backup.c
+msgid "The backup was cancelled."
+msgstr "Il backup è stato annullato."
+
+#: src/backup.c
+msgid "The backup failed."
+msgstr "Il backup non è riuscito."
+
+#: src/files.c
+msgid "Measuring the folders and files."
+msgstr "Calcolo della dimensione di cartelle e file."
+
+#: src/files.c
+msgid "This folder is empty."
+msgstr "Questa cartella è vuota."
+
+#: src/files.c
+#, c-format
+msgid ""
+"%s\n"
+"Free %s, needed %s. That is enough now."
+msgstr ""
+"%s\n"
+"Libero %s, necessario %s. Ora è sufficiente."
+
+#: src/files.c
+#, c-format
+msgid ""
+"%s\n"
+"Free %s, needed %s."
+msgstr ""
+"%s\n"
+"Libero %s, necessario %s."
+
+#: src/files.c
+#, c-format
+msgid ""
+"%s\n"
+"Free %s."
+msgstr ""
+"%s\n"
+"Libero %s."
+
+#: src/files.c src/plugins.c
+msgid "Name"
+msgstr "Nome"
+
+#: src/files.c
+msgid "Delete"
+msgstr "Elimina"
+
+#: src/files.c
+#, c-format
+msgid "Delete the folder %s with everything in it (%s)? This cannot be undone."
+msgstr ""
+"Eliminare la cartella %s con tutto il suo contenuto (%s)? L'operazione non "
+"può essere annullata."
+
+#: src/files.c
+#, c-format
+msgid "Delete %s (%s)? This cannot be undone."
+msgstr "Eliminare %s (%s)? L'operazione non può essere annullata."
+
+#: src/files.c
+msgid "Deleting..."
+msgstr "Eliminazione..."
+
+#: src/files.c
+#, c-format
+msgid "%s cannot be deleted completely: %s"
+msgstr "Impossibile eliminare completamente %s: %s"
+
+#: src/crash.c
+msgid "Crash report"
+msgstr "Segnalazione crash"
+
+#: src/crash.c
+msgid "Crash log only"
+msgstr "Solo log del crash"
+
+#: src/crash.c
+msgid "Crash log and more details (recommended)"
+msgstr "Log del crash e altri dettagli (consigliato)"
+
+#: src/crash.c src/viewer.c
+msgid "Confirm"
+msgstr "Conferma"
+
+#. TRANSLATORS: %s is the distribution, e.g. OpenATV.
+#: src/crash.c
+#, c-format
+msgid ""
+"Which information should be sent to the %s ticket system? You see everything "
+"before it is sent."
+msgstr ""
+"Quali informazioni vuoi inviare al sistema di ticket di %s? Vedi tutto prima "
+"dell'invio."
+
+#: src/crash.c
+msgid ""
+"Crash reports are not installed. The CrashReporter plugin provides them."
+msgstr ""
+"Le segnalazioni dei crash non sono installate. Le fornisce il plugin "
+"CrashReporter."
+
+#: src/crash.c
+msgid "crashreporter cannot be started."
+msgstr "Impossibile avviare crashreporter."
+
+#: src/crash.c
+msgid "Sending the crash report."
+msgstr "Invio della segnalazione del crash."
+
+#: src/crash.c
+msgid "Preparing the crash report."
+msgstr "Preparazione della segnalazione del crash."
+
+#: src/crash.c
+#, c-format
+msgid ""
+"Tracking number: %s\n"
+"\n"
+"Scan the QR code or open the link on a phone or PC. Sign in and describe "
+"what happened, so the developers can help. The report stays open for 48 "
+"hours."
+msgstr ""
+"Numero di tracciamento: %s\n"
+"\n"
+"Scansiona il codice QR o apri il link su un telefono o un PC. Accedi e "
+"descrivi cosa è successo, così gli sviluppatori potranno aiutarti. La "
+"segnalazione resta aperta per 48 ore."
+
+#: src/crash.c
+msgid "The crash report was not sent."
+msgstr "La segnalazione del crash non è stata inviata."
+
+#: src/console.c src/viewer.c
+msgid "Yes"
+msgstr "Sì"
+
+#: src/console.c src/viewer.c
+msgid "No"
+msgstr "No"
+
+#: src/console.c
+msgid "Answer"
+msgstr "Rispondi"
+
+#: src/slots.c
+msgid "Loading the multiboot selector from GitHub."
+msgstr "Caricamento del selettore multiboot da GitHub."
+
+#: src/slots.c
+msgid "Looking for the newest release..."
+msgstr "Ricerca della versione più recente..."
+
+#: src/slots.c
+msgid "Looking for the images in the slots."
+msgstr "Ricerca delle immagini negli slot."
+
+#: src/slots.c
+msgid "Boot"
+msgstr "Avvia"
+
+#: src/slots.c
+#, c-format
+msgid "Slot %s: %s"
+msgstr "Slot %s: %s"
+
+#: src/slots.c
+msgid "Which slot should the receiver start?"
+msgstr "Quale slot deve avviare il ricevitore?"
+
+#: src/slots.c
+msgid ""
+"The multiboot selector could not be loaded from GitHub. The receiver needs a "
+"network connection for it."
+msgstr ""
+"Impossibile caricare il selettore multiboot da GitHub. Il ricevitore "
+"necessita di una connessione di rete."
+
+#: src/slots.c
+msgid "The slots could not be read."
+msgstr "Impossibile leggere gli slot."
+
+#: src/slots.c
+msgid "There is no slot to boot."
+msgstr "Non c'è alcuno slot da avviare."
+
+#: src/slots.c
+msgid "Switching to the slot."
+msgstr "Passaggio allo slot."
+
+#: src/slots.c
+msgid "The slot could not be switched."
+msgstr "Impossibile passare allo slot."
+
+#: src/plugins.c src/repair.c
+msgid "Enigma2 system files"
+msgstr "File di sistema di Enigma2"
+
+#: src/plugins.c
+msgid "Plugin"
+msgstr "Plugin"
+
+#: src/plugins.c
+msgid "System plugin"
+msgstr "Plugin di sistema"
+
+#: src/plugins.c
+#, c-format
+msgid "%s cannot be written: %s"
+msgstr "Impossibile scrivere %s: %s"
+
+#: src/plugins.c
+msgid "Stopped responding while loading"
+msgstr "Ha smesso di rispondere durante il caricamento"
+
+#: src/plugins.c
+msgid "Python error while loading"
+msgstr "Errore Python durante il caricamento"
+
+#: src/plugins.c
+#, c-format
+msgid "Crashed while loading (%s)"
+msgstr "Crash durante il caricamento (%s)"
+
+#: src/plugins.c
+msgid "Crashed while loading"
+msgstr "Crash durante il caricamento"
+
+#: src/plugins.c
+#, c-format
+msgid "Needed by %.63s"
+msgstr "Richiesto da %.63s"
+
+#: src/plugins.c
+#, c-format
+msgid "Needs %s (%s), which is disabled"
+msgstr "Richiede %s (%s), che è disattivato"
+
+#: src/plugins.c
+#, c-format
+msgid "Failed to load: %.140s"
+msgstr "Caricamento non riuscito: %.140s"
+
+#: src/plugins.c
+msgid "unknown error"
+msgstr "errore sconosciuto"
+
+#: src/plugins.c
+msgid "In the traceback of the crash"
+msgstr "Nel traceback del crash"
+
+#: src/plugins.c
+#, c-format
+msgid "%s is there twice, remove one of them first."
+msgstr "%s è presente due volte, rimuovine prima uno."
+
+#: src/plugins.c
+#, c-format
+msgid " and %d more"
+msgid_plural " and %d more"
+msgstr[0] " e %d altro"
+msgstr[1] " e altri %d"
+
+#: src/plugins.c
+msgid "Disable permanently"
+msgstr "Disattiva in modo permanente"
+
+#: src/plugins.c
+msgid "Enable"
+msgstr "Attiva"
+
+#: src/plugins.c
+msgid "Disable temporarily"
+msgstr "Disattiva temporaneamente"
+
+#: src/plugins.c
+msgid "Disable"
+msgstr "Disattiva"
+
+#: src/plugins.c
+#, c-format
+msgid "%d foreign file"
+msgid_plural "%d foreign files"
+msgstr[0] "%d file estraneo"
+msgstr[1] "%d file estranei"
+
+#: src/plugins.c
+#, c-format
+msgid "%d changed file"
+msgid_plural "%d changed files"
+msgstr[0] "%d file modificato"
+msgstr[1] "%d file modificati"
+
+#: src/plugins.c
+msgid "System"
+msgstr "Sistema"
+
+#: src/plugins.c src/repair.c
+msgid "Repair"
+msgstr "Ripara"
+
+#: src/plugins.c
+msgid ""
+"A file of Enigma2 that was changed after it was installed caused the "
+"problem. Repair the system files of Enigma2 in the first row."
+msgstr ""
+"Il problema è stato causato da un file di Enigma2 modificato dopo "
+"l'installazione. Ripara i file di sistema di Enigma2 nella prima riga."
+
+#: src/plugins.c
+msgid ""
+"A file that a skin or add-on put into the folders of Enigma2 caused the "
+"problem. Repair the system files of Enigma2 in the first row."
+msgstr ""
+"Il problema è stato causato da un file che una skin o un add-on ha inserito "
+"nelle cartelle di Enigma2. Ripara i file di sistema di Enigma2 nella prima "
+"riga."
+
+#: src/plugins.c
+msgid ""
+"The plugin that caused the problem is marked. Changes take effect when "
+"Enigma2 starts again."
+msgid_plural ""
+"The plugins that caused the problem are marked. Changes take effect when "
+"Enigma2 starts again."
+msgstr[0] ""
+"Il plugin che ha causato il problema è evidenziato. Le modifiche avranno "
+"effetto al prossimo avvio di Enigma2."
+msgstr[1] ""
+"I plugin che hanno causato il problema sono evidenziati. Le modifiche "
+"avranno effetto al prossimo avvio di Enigma2."
+
+#: src/plugins.c
+msgid ""
+"No plugin caused the problem, Enigma2 itself is affected. Disabling plugins "
+"does not help here, repairing the system files of Enigma2 in the first row, "
+"a software update or flashing an image can."
+msgstr ""
+"Nessun plugin ha causato il problema, è coinvolto Enigma2 stesso. Qui "
+"disattivare i plugin non serve; possono invece aiutare la riparazione dei "
+"file di sistema di Enigma2 nella prima riga, un aggiornamento software o il "
+"flash di un'immagine."
+
+#: src/plugins.c
+msgid ""
+"The first row restores the original files of Enigma2, the plugins below are "
+"disabled and enabled. Changes take effect when Enigma2 starts again."
+msgstr ""
+"La prima riga ripristina i file originali di Enigma2, i plugin sottostanti "
+"si disattivano e si attivano. Le modifiche avranno effetto al prossimo avvio "
+"di Enigma2."
+
+#: src/plugins.c
+msgid ""
+"Plugins disabled temporarily are enabled again when the receiver restarts."
+msgstr ""
+"I plugin disattivati temporaneamente vengono riattivati al riavvio del "
+"ricevitore."
+
+#: src/plugins.c
+msgid "Type"
+msgstr "Tipo"
+
+#: src/plugins.c
+msgid "Problem"
+msgstr "Problema"
+
+#: src/plugins.c
+#, c-format
+msgid "%s (temporarily)"
+msgstr "%s (temporaneamente)"
+
+#: src/plugins.c
+#, c-format
+msgid "%s (disabled)"
+msgstr "%s (disattivato)"
+
+#: src/plugins.c
+#, c-format
+msgid "%s (%d disabled)"
+msgid_plural "%s (%d disabled)"
+msgstr[0] "%s (%d disattivato)"
+msgstr[1] "%s (%d disattivati)"
+
+#: src/plugins.c
+msgid "Checking what uses it..."
+msgstr "Verifica di cosa lo utilizza..."
+
+#: src/plugins.c
+#, c-format
+msgid ""
+"%s is used by %s.\n"
+"\n"
+"They will not load while it is disabled. Disable anyway?"
+msgstr ""
+"%s è utilizzato da %s.\n"
+"\n"
+"Questi non verranno caricati finché è disattivato. Disattivare comunque?"
+
+#: src/plugins.c
+msgid "Checking the plugins and the system files..."
+msgstr "Verifica dei plugin e dei file di sistema..."
+
+#: src/repair.c
+msgid ""
+"This file does not belong to any installed package. A skin or add-on put it "
+"into the folders of Enigma2, where it can replace a file of Enigma2. The "
+"repair moves it aside and installs Enigma2 again from the feed, you are "
+"asked before."
+msgid_plural ""
+"These files do not belong to any installed package. A skin or add-on put "
+"them into the folders of Enigma2, where they can replace files of Enigma2. "
+"The repair moves them aside and installs Enigma2 again from the feed, you "
+"are asked before."
+msgstr[0] ""
+"Questo file non appartiene a nessun pacchetto installato. Una skin o un add-"
+"on lo ha inserito nelle cartelle di Enigma2, dove può sostituire un file di "
+"Enigma2. La riparazione lo mette da parte e reinstalla Enigma2 dal feed, "
+"previa conferma."
+msgstr[1] ""
+"Questi file non appartengono a nessun pacchetto installato. Una skin o un "
+"add-on li ha inseriti nelle cartelle di Enigma2, dove possono sostituire "
+"file di Enigma2. La riparazione li mette da parte e reinstalla Enigma2 dal "
+"feed, previa conferma."
+
+#: src/repair.c
+msgid ""
+"This file of Enigma2 was changed after it was installed, e.g. by a file of a "
+"skin or add-on. The repair installs Enigma2 again from the feed, which "
+"restores it, you are asked before."
+msgid_plural ""
+"These files of Enigma2 were changed after it was installed, e.g. by a file "
+"of a skin or add-on. The repair installs Enigma2 again from the feed, which "
+"restores them, you are asked before."
+msgstr[0] ""
+"Questo file di Enigma2 è stato modificato dopo l'installazione, ad es. da un "
+"file di una skin o di un add-on. La riparazione reinstalla Enigma2 dal feed, "
+"ripristinandolo, previa conferma."
+msgstr[1] ""
+"Questi file di Enigma2 sono stati modificati dopo l'installazione, ad es. da "
+"un file di una skin o di un add-on. La riparazione reinstalla Enigma2 dal "
+"feed, ripristinandoli, previa conferma."
+
+#: src/repair.c
+msgid ""
+"No foreign files were found. The repair installs Enigma2 again from the "
+"feed, which restores its original files, you are asked before."
+msgstr ""
+"Non sono stati trovati file estranei. La riparazione reinstalla Enigma2 dal "
+"feed, ripristinandone i file originali, previa conferma."
+
+#: src/repair.c
+msgid "Changed files of Enigma2, installing it again restores them:"
+msgstr "File di Enigma2 modificati, la reinstallazione li ripristina:"
+
+#: src/repair.c
+#, c-format
+msgid "%s, %d foreign file"
+msgid_plural "%s, %d foreign files"
+msgstr[0] "%s, %d file estraneo"
+msgstr[1] "%s, %d file estranei"
+
+#: src/repair.c
+#, c-format
+msgid "%s, %d changed file"
+msgid_plural "%s, %d changed files"
+msgstr[0] "%s, %d file modificato"
+msgstr[1] "%s, %d file modificati"
+
+#: src/repair.c
+#, c-format
+msgid ""
+"The feed has Enigma2 %s, installed is %s. The repair installs it without the "
+"other packages, the software update updates all of them. Repair anyway?"
+msgstr ""
+"Il feed contiene Enigma2 %s, quello installato è %s. La riparazione lo "
+"installa senza gli altri pacchetti, l'aggiornamento software li aggiorna "
+"tutti. Riparare comunque?"
+
+#: src/repair.c
+#, c-format
+msgid "Install Enigma2 %s again from the feed now?"
+msgstr "Reinstallare ora Enigma2 %s dal feed?"
+
+#: src/repair.c
+msgid "The foreign file is moved aside first."
+msgid_plural "The foreign files are moved aside first."
+msgstr[0] "Il file estraneo viene prima messo da parte."
+msgstr[1] "I file estranei vengono prima messi da parte."
+
+#: src/repair.c src/update.c
+msgid "Updating the package lists"
+msgstr "Aggiornamento degli elenchi dei pacchetti"
+
+#: src/repair.c
+msgid ""
+"The package lists could not be updated, nothing was changed. The repair "
+"needs the feed."
+msgstr ""
+"Impossibile aggiornare gli elenchi dei pacchetti, non è stato modificato "
+"nulla. La riparazione richiede il feed."
+
+#: src/repair.c
+msgid "Installing Enigma2 again"
+msgstr "Reinstallazione di Enigma2"
+
+#: src/repair.c
+#, c-format
+msgid ""
+"Enigma2 is installed again, the foreign files are in %s. Restart Enigma2 in "
+"the menu."
+msgstr ""
+"Enigma2 è stato reinstallato, i file estranei si trovano in %s. Riavvia "
+"Enigma2 dal menu."
+
+#: src/repair.c
+msgid "Enigma2 is installed again. Restart Enigma2 in the menu."
+msgstr "Enigma2 è stato reinstallato. Riavvia Enigma2 dal menu."
+
+#: src/repair.c
+msgid "Enigma2 could not be installed again."
+msgstr "Impossibile reinstallare Enigma2."
+
+#: src/update.c
+msgid "feed status unknown"
+msgstr "stato del feed sconosciuto"
+
+#: src/update.c
+msgid "feed disabled"
+msgstr "feed disattivato"
+
+#: src/update.c
+msgid "feed unstable"
+msgstr "feed instabile"
+
+#: src/update.c
+msgid "feed stable"
+msgstr "feed stabile"
+
+#: src/update.c
+#, c-format
+msgid "Warning: more than %d packages, flashing a new image is safer."
+msgstr ""
+"Attenzione: più di %d pacchetti, è più sicuro flashare una nuova immagine."
+
+#: src/update.c
+#, c-format
+msgid "%d package"
+msgid_plural "%d packages"
+msgstr[0] "%d pacchetto"
+msgstr[1] "%d pacchetti"
+
+#: src/update.c
+msgid "Package"
+msgstr "Pacchetto"
+
+#: src/update.c
+msgid "Installed"
+msgstr "Installato"
+
+#: src/update.c
+msgid "New"
+msgstr "Nuovo"
+
+#: src/update.c
+msgid "Update now"
+msgstr "Aggiorna ora"
+
+#: src/update.c
+msgid "Checking the status of the feed."
+msgstr "Verifica dello stato del feed."
+
+#: src/update.c
+msgid ""
+"The feed of this image is being updated or is disabled right now. Please try "
+"the update again later."
+msgstr ""
+"Il feed di questa immagine è in fase di aggiornamento o al momento "
+"disattivato. Riprova l'aggiornamento più tardi."
+
+#: src/update.c
+msgid "The package lists could not be updated."
+msgstr "Impossibile aggiornare gli elenchi dei pacchetti."
+
+#: src/update.c
+msgid "Looking for updates."
+msgstr "Ricerca di aggiornamenti."
+
+#: src/update.c
+msgid "There are no updates available."
+msgstr "Non ci sono aggiornamenti disponibili."
+
+#: src/update.c
+msgid "Updating"
+msgstr "Aggiornamento in corso"
+
+#: src/update.c
+msgid "The update is finished, restart the receiver in the menu."
+msgstr "Aggiornamento completato, riavvia il ricevitore dal menu."
+
+#: src/update.c
+#, c-format
+msgid "The update failed, see %s."
+msgstr "Aggiornamento non riuscito, vedi %s."
+
+#: src/about.c
+msgid "The license is empty."
+msgstr "La licenza è vuota."
+
+#: src/about.c
+msgid "Free software under the GPLv3. OK shows the full license of each part."
+msgstr ""
+"Software libero con licenza GPLv3. OK mostra la licenza completa di ogni "
+"parte."
+
+#: src/about.c
+msgid "Component"
+msgstr "Componente"
+
+#: src/about.c
+msgid "Part"
+msgstr "Parte"
+
+#: src/about.c
+msgid "License"
+msgstr "Licenza"
+
+#: src/ui.c
+msgid "Error"
+msgstr "Errore"
+
+#: src/ui.c
+msgid "ERROR"
+msgstr "ERRORE"
+
+#: include/licenses.h
+msgid "this application"
+msgstr "questa applicazione"
+
+#: include/licenses.h
+msgid "the graphics library"
+msgstr "la libreria grafica"
+
+#: include/licenses.h
+msgid "by Project Nayuki, part of LVGL"
+msgstr "di Project Nayuki, parte di LVGL"
+
+#: include/licenses.h
+msgid "the font"
+msgstr "il font"
+
+#: include/licenses.h
+msgid "the icons"
+msgstr "le icone"
+
+#: plugin/plugin.py
+msgid "Recovery Manager"
+msgstr "Recovery Manager"
+
+#: plugin/plugin.py
+msgid "Enigma2 stops and the Open Recovery Manager starts instead. Continue?"
+msgstr ""
+"Enigma2 si ferma e al suo posto si avvia Open Recovery Manager. Continuare?"
+
+#: plugin/plugin.py
+msgid "Restarts Enigma2 into the Open Recovery Manager."
+msgstr "Riavvia Enigma2 in Open Recovery Manager."
