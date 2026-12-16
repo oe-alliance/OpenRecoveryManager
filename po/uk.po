@@ -6,463 +6,1585 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ORM\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-25 10:38+0100\n"
-"PO-Revision-Date: 2026-11-07 08:00+0200\n"
+"POT-Creation-Date: 2026-10-25 09:55+0000\n"
+"PO-Revision-Date: 2026-12-16 23:30+0100\n"
 "Last-Translator: User\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
+#: src/main.c
 msgid "STARTED FROM THE CONSOLE"
 msgstr "ЗАПУЩЕНО З КОНСОЛІ"
 
+#: src/main.c
 msgid "Enigma2 is stopped"
 msgstr "Enigma2 зупинено"
 
-msgid "Recovery Manager runs from a console session. After it ends, Enigma2 can be started again with init 3."
-msgstr "Recovery Manager запущено з консольної сесії. Після завершення Enigma2 можна знову запустити командою init 3."
+#: src/main.c
+msgid ""
+"Recovery Manager runs from a console session. After it ends, Enigma2 can be "
+"started again with init 3."
+msgstr ""
+"Recovery Manager запущено з консольної сесії. Після завершення Enigma2 можна "
+"знову запустити командою init 3."
 
+#: src/main.c
 msgid "OPENED FROM THE MENU"
 msgstr "ВІДКРИТО З МЕНЮ"
 
+#: src/main.c
 msgid "Enigma2 is paused"
 msgstr "Enigma2 призупинено"
 
-msgid "Recovery Manager was opened from the menu. After it ends, Enigma2 starts again on its own."
-msgstr "Recovery Manager відкрито з меню. Після завершення Enigma2 автоматично перезапуститься."
+#: src/main.c
+msgid ""
+"Recovery Manager was opened from the menu. After it ends, Enigma2 starts "
+"again on its own."
+msgstr ""
+"Recovery Manager відкрито з меню. Після завершення Enigma2 автоматично "
+"перезапуститься."
 
+#: src/main.c
 msgid "ENIGMA2 STOPPED RESPONDING WHILE STARTING"
 msgstr "ENIGMA2 ПЕРЕСТАЛА ВІДПОВІДАТИ ПІД ЧАС ЗАПУСКУ"
 
+#: src/main.c
 msgid "ENIGMA2 STOPPED WITH A PYTHON ERROR SHORTLY AFTER THE START"
 msgstr "ENIGMA2 ЗУПИНИЛАСЯ З ПОМИЛКОЮ PYTHON НЕВДОВЗІ ПІСЛЯ ЗАПУСКУ"
 
+#: src/main.c
 msgid "ENIGMA2 STOPPED WITH A PYTHON ERROR WHILE STARTING"
 msgstr "ENIGMA2 ЗУПИНИЛАСЯ З ПОМИЛКОЮ PYTHON ПІД ЧАС ЗАПУСКУ"
 
+#: src/main.c
 msgid "ENIGMA2 CRASHED SHORTLY AFTER THE START"
 msgstr "ENIGMA2 ЗАЗНАЛА ЗБОЮ НЕВДОВЗІ ПІСЛЯ ЗАПУСКУ"
 
+#: src/main.c
 msgid "ENIGMA2 CRASHED WHILE STARTING"
 msgstr "ENIGMA2 ЗАЗНАЛА ЗБОЮ ПІД ЧАС ЗАПУСКУ"
 
+#: src/main.c
+#, c-format
 msgid "Signal %s"
 msgstr "Сигнал %s"
 
+#: src/main.c
+#, c-format
 msgid "Last step: %s"
 msgstr "Останній крок: %s"
 
+#: src/main.c src/crash.c
 msgid "unknown"
 msgstr "невідомо"
 
+#: src/main.c
+#, c-format
 msgid "Cause: Enigma2 itself, %s is missing"
 msgstr "Причина: Сама Enigma2, %s відсутній"
 
+#: src/main.c src/ui.c
+#, c-format
 msgid "%s (current)"
 msgstr "%s (поточний)"
 
+#: src/main.c
+#, c-format
 msgid "Crash logs (%d)"
 msgstr "Логи збоїв (%d)"
 
+#: src/main.c
 msgid "Date"
 msgstr "Дата"
 
+#: src/main.c
 msgid "File"
 msgstr "Файл"
 
+#: src/main.c src/flash.c src/files.c
 msgid "Size"
 msgstr "Розмір"
 
+#: src/main.c src/reset.c src/flash.c src/backup.c src/files.c src/crash.c
+#: src/console.c src/slots.c src/plugins.c src/about.c src/language.c
+#: src/viewer.c
 msgid "Select"
 msgstr "Вибрати"
 
+#: src/main.c
 msgid "Show"
 msgstr "Показати"
 
+#: src/main.c src/flash.c src/files.c src/plugins.c src/repair.c src/about.c
+#: src/language.c src/ui.c
 msgid "Back"
 msgstr "Назад"
 
+#: src/main.c
 msgid "Which crash log should be shown? The newest is at the top."
 msgstr "Який лог збою показати? Найновіший зверху."
 
+#: src/main.c
+#, c-format
+msgid "Crash log, %s (%d line)"
+msgid_plural "Crash log, %s (%d lines)"
+msgstr[0] "Лог збою, %s (%d рядок)"
+msgstr[1] "Лог збою, %s (%d рядки)"
+msgstr[2] "Лог збою, %s (%d рядків)"
+
+#: src/main.c
 msgid "none"
 msgstr "немає"
 
+#: src/main.c
+#, c-format
+msgid "Socket log (%d line)"
+msgid_plural "Socket log (%d lines)"
+msgstr[0] "Лог сокета (%d рядок)"
+msgstr[1] "Лог сокета (%d рядки)"
+msgstr[2] "Лог сокета (%d рядків)"
+
+#: src/main.c
 msgid "Time"
 msgstr "Час"
 
+#: src/main.c
 msgid "Duration"
 msgstr "Тривалість"
 
+#: src/main.c
 msgid "Message"
 msgstr "Повідомлення"
 
+#: src/main.c src/flash.c src/repair.c src/update.c src/about.c src/viewer.c
 msgid "Scroll"
 msgstr "Прокрутка"
 
+#: src/main.c
 msgid "Switch log"
 msgstr "Змінити лог"
 
+#: src/main.c
 msgid "Socket log"
 msgstr "Лог сокета"
 
+#: src/main.c src/remote.c src/reset.c src/flash.c src/backup.c src/crash.c
+#: src/slots.c src/plugins.c src/update.c src/viewer.c
 msgid "Menu"
 msgstr "Меню"
 
+#: src/main.c
 msgid "Crash log"
 msgstr "Лог збою"
 
+#: src/main.c
 msgid "There is no log of the last start."
 msgstr "Немає логу останнього запуску."
 
+#: src/main.c
 msgid "There is no crash log."
 msgstr "Немає логів збоїв."
 
+#: src/main.c
 msgid "Restart Enigma2"
 msgstr "Перезапустити Enigma2"
 
+#: src/main.c
 msgid "Show crash log"
 msgstr "Показати лог збою"
 
+#: src/main.c
 msgid "Send crash report"
 msgstr "Надіслати звіт про збій"
 
+#: src/main.c src/plugins.c
 msgid "Repair Enigma2"
 msgstr "Відновити Enigma2"
 
+#: src/main.c src/update.c
 msgid "Software update"
 msgstr "Оновлення ПЗ"
 
+#: src/main.c src/reset.c
 msgid "Reset settings"
 msgstr "Скинути налаштування"
 
+#: src/main.c src/backup.c
 msgid "Back up image"
 msgstr "Резервна копія іміджу"
 
+#: src/main.c src/flash.c
 msgid "Flash online/local"
 msgstr "Прошивка онлайн/локально"
 
+#: src/main.c src/slots.c
 msgid "Boot another slot"
 msgstr "Завантажити інший слот"
 
-msgid "Starts Enigma2 again. If a plugin or a file of a skin keeps it from starting, repair Enigma2 first. You can disable faulty plugins and install Enigma2 again."
-msgstr "Запускає Enigma2 знову. Якщо плагін або файл скіна заважають запуску, спочатку відновіть Enigma2. Ви можете вимкнути несправні плагіни та інсталювати Enigma2 заново."
+#: src/main.c
+msgid ""
+"Starts Enigma2 again. If a plugin or a file of a skin keeps it from "
+"starting, repair Enigma2 first. You can disable faulty plugins and install "
+"Enigma2 again."
+msgstr ""
+"Запускає Enigma2 знову. Якщо плагін або файл скіна заважають запуску, "
+"спочатку відновіть Enigma2. Ви можете вимкнути несправні плагіни та "
+"інсталювати Enigma2 заново."
 
-msgid "Shows the newest crash log of Enigma2. BLUE shows the steps of the last start."
-msgstr "Показує найновіший лог збою Enigma2. СИНІЙ показує кроки останнього запуску."
+#: src/main.c
+msgid ""
+"Shows the newest crash log of Enigma2. BLUE shows the steps of the last "
+"start."
+msgstr ""
+"Показує найновіший лог збою Enigma2. СИНІЙ показує кроки останнього запуску."
 
-msgid "Restores the original files of Enigma2 and keeps it from loading a plugin, temporarily or permanently. A plugin that caused problems at the last start is marked and chosen at first. The settings stay."
-msgstr "Відновлює оригінальні файли Enigma2 та запобігає завантаженню плагіна, тимчасово або постійно. Плагін, який спричинив проблеми під час останнього запуску, буде позначено та вибрано першим. Налаштування зберігаються."
+#: src/main.c
+msgid ""
+"Restores the original files of Enigma2 and keeps it from loading a plugin, "
+"temporarily or permanently. A plugin that caused problems at the last start "
+"is marked and chosen at first. The settings stay."
+msgstr ""
+"Відновлює оригінальні файли Enigma2 та запобігає завантаженню плагіна, "
+"тимчасово або постійно. Плагін, який спричинив проблеми під час останнього "
+"запуску, буде позначено та вибрано першим. Налаштування зберігаються."
 
-msgid "Installs the latest updates for your receiver. You see the list and confirm before anything is installed."
-msgstr "Встановлює найновіші оновлення для вашого ресивера. Ви побачите список і підтвердите перед встановленням."
+#: src/main.c
+msgid ""
+"Installs the latest updates for your receiver. You see the list and confirm "
+"before anything is installed."
+msgstr ""
+"Встановлює найновіші оновлення для вашого ресивера. Ви побачите список і "
+"підтвердите перед встановленням."
 
-msgid "Resets the skin, the settings or all of Enigma2 to the state of a new installation. Your old settings are moved aside, so nothing is deleted for good."
-msgstr "Скидає скін, налаштування або всю Enigma2 до стану нової інсталяції. Ваші старі налаштування будуть перенесені, тому нічого не видаляється остаточно."
+#: src/main.c
+msgid ""
+"Resets the skin, the settings or all of Enigma2 to the state of a new "
+"installation. Your old settings are moved aside, so nothing is deleted for "
+"good."
+msgstr ""
+"Скидає скін, налаштування або всю Enigma2 до стану нової інсталяції. Ваші "
+"старі налаштування будуть перенесені, тому нічого не видаляється остаточно."
 
-msgid "Saves the running image as a zip file on a USB stick or hard disk, so it can be flashed again later."
-msgstr "Зберігає поточний імідж як zip-файл на USB-флешку або жорсткий диск, щоб його можна було прошити пізніше."
+#: src/main.c
+msgid ""
+"Saves the running image as a zip file on a USB stick or hard disk, so it can "
+"be flashed again later."
+msgstr ""
+"Зберігає поточний імідж як zip-файл на USB-флешку або жорсткий диск, щоб "
+"його можна було прошити пізніше."
 
-msgid "Flashes an image into the running slot, from the feed of the running distribution or from the media. A check with ofgwrite tests the image before anything is written."
-msgstr "Прошиває імідж у поточний слот із фіда дистрибутива або з носія. Перевірка за допомогою ofgwrite тестує імідж перед записом."
+#: src/main.c
+msgid ""
+"Flashes an image into the running slot, from the feed of the running "
+"distribution or from the media. A check with ofgwrite tests the image before "
+"anything is written."
+msgstr ""
+"Прошиває імідж у поточний слот із фіда дистрибутива або з носія. Перевірка "
+"за допомогою ofgwrite тестує імідж перед записом."
 
+#: src/main.c
 msgid "Restarts the receiver with the image of another slot."
 msgstr "Перезапускає ресивер з іміджем іншого слота."
 
+#: src/main.c
 msgid "Ends the Open Recovery Manager. Enigma2 stays stopped."
 msgstr "Завершує роботу Open Recovery Manager. Enigma2 залишається зупиненою."
 
+#: src/main.c
+#, c-format
 msgid "Newest crash log: %s"
 msgstr "Найновіший лог збою: %s"
 
-msgid "Sends the crash report to the %s ticket system, so the developers can find the error. You see everything before it is sent."
-msgstr "Надсилає звіт про збій у тікет-систему %s, щоб розробники могли знайти помилку. Ви побачите все перед відправкою."
+#. TRANSLATORS: %s is the distribution, e.g. OpenATV.
+#: src/main.c
+#, c-format
+msgid ""
+"Sends the crash report to the %s ticket system, so the developers can find "
+"the error. You see everything before it is sent."
+msgstr ""
+"Надсилає звіт про збій у тікет-систему %s, щоб розробники могли знайти "
+"помилку. Ви побачите все перед відправкою."
 
+#: src/main.c
+#, c-format
 msgid "Restart in %d s, any key cancels"
 msgstr "Перезапуск через %d сек, будь-яка кнопка скасовує"
 
+#: src/main.c src/language.c
 msgid "Language"
 msgstr "Мова"
 
+#: src/main.c src/flash.c src/files.c
 msgid "Open"
 msgstr "Відкрити"
 
+#: src/main.c src/flash.c src/language.c
 msgid "Choose"
 msgstr "Вибрати"
 
+#: src/main.c src/remote.c
 msgid "Remote Support"
 msgstr "Віддалена підтримка"
 
+#: src/main.c src/about.c
 msgid "About"
 msgstr "Про програму"
 
+#: src/main.c
 msgid "Reboot"
 msgstr "Перезавантаження"
 
+#: src/main.c
 msgid "Shutdown"
 msgstr "Вимкнення"
 
+#: src/main.c
+#, c-format
+msgid ""
+"%s %s (%s)\n"
+"%s %s, build %s (%s)\n"
+"Enigma2 revision %s"
+msgstr ""
+"%s %s (%s)\n"
+"%s %s, збірка %s (%s)\n"
+"Ревізія Enigma2 %s"
+
+#: src/main.c
 msgid "Exit"
 msgstr "Вихід"
 
-msgid "End the Remote Support session? The supporter can then no longer work on the receiver."
-msgstr "Завершити сесію віддаленої підтримки? Після цього помічник більше не зможе працювати з ресивером."
+#: src/remote.c
+msgid ""
+"End the Remote Support session? The supporter can then no longer work on the "
+"receiver."
+msgstr ""
+"Завершити сесію віддаленої підтримки? Після цього помічник більше не зможе "
+"працювати з ресивером."
 
+#: src/remote.c src/flash.c src/backup.c
 msgid "Cancel"
 msgstr "Скасувати"
 
+#: src/remote.c
 msgid "Starting the Remote Support session."
 msgstr "Запуск сесії віддаленої підтримки."
 
+#: src/remote.c
 msgid "Connecting to the support server, this takes a few seconds."
 msgstr "Підключення до сервера підтримки, це займе кілька секунд."
 
-msgid "Scan the QR code with your phone and send the link to your supporter from there."
+#: src/remote.c
+msgid ""
+"Scan the QR code with your phone and send the link to your supporter from "
+"there."
 msgstr "Відскануйте QR-код телефоном та надішліть посилання вашому помічнику."
 
+#: src/remote.c
 msgid "Send the link below to your supporter or let them scan the QR code."
-msgstr "Надішліть посилання нижче вашому помічнику або дайте йому відсканувати QR-код."
+msgstr ""
+"Надішліть посилання нижче вашому помічнику або дайте йому відсканувати QR-"
+"код."
 
-msgid "Approved users can open terminals. Everybody who joins later has to be approved as well."
-msgstr "Затверджені користувачі можуть відкривати термінали. Кожен, хто приєднається пізніше, також має бути затверджений."
+#: src/remote.c
+msgid ""
+"Approved users can open terminals. Everybody who joins later has to be "
+"approved as well."
+msgstr ""
+"Затверджені користувачі можуть відкривати термінали. Кожен, хто приєднається "
+"пізніше, також має бути затверджений."
 
-msgid "When somebody joins the session, you have to approve the access with the remote control."
-msgstr "Коли хтось приєднується до сесії, ви повинні підтвердити доступ за допомогою пульта."
+#: src/remote.c
+msgid ""
+"When somebody joins the session, you have to approve the access with the "
+"remote control."
+msgstr ""
+"Коли хтось приєднується до сесії, ви повинні підтвердити доступ за допомогою "
+"пульта."
 
+#: src/remote.c
 msgid "The session keeps running in the menu and ends when Enigma2 starts."
 msgstr "Сесія продовжує працювати в меню і завершиться після запуску Enigma2."
 
+#: src/remote.c
 msgid "The session keeps running in the menu and after Enigma2 starts."
 msgstr "Сесія продовжує працювати в меню і після запуску Enigma2."
 
+#: src/remote.c
 msgid "Ending the session..."
 msgstr "Завершення сесії..."
 
+#: src/remote.c
 msgid "End session"
 msgstr "Завершити сесію"
 
-msgid "Do not post the link or a screenshot of it in public forums: everybody who has it can try to join and sees the terminals until you deny the access."
-msgstr "Не публікуйте посилання чи його скріншот на публічних форумах: кожен, хто його має, може спробувати приєднатися та бачитиме термінали, поки ви не відхилите доступ."
+#: src/remote.c
+msgid ""
+"Do not post the link or a screenshot of it in public forums: everybody who "
+"has it can try to join and sees the terminals until you deny the access."
+msgstr ""
+"Не публікуйте посилання чи його скріншот на публічних форумах: кожен, хто "
+"його має, може спробувати приєднатися та бачитиме термінали, поки ви не "
+"відхилите доступ."
 
+#: src/remote.c
 msgid "Scan with your phone to send the link to your supporter"
 msgstr "Відскануйте телефоном, щоб надіслати посилання помічнику"
 
+#: src/remote.c
 msgid "Scan to open the support session"
 msgstr "Відскануйте, щоб відкрити сесію підтримки"
 
+#: src/remote.c
+#, c-format
+msgid ""
+"Users: %s\n"
+"Terminals: %d"
+msgstr ""
+"Користувачі: %s\n"
+"Термінали: %d"
+
+#: src/remote.c
+msgid ""
+"Not installed, it goes into RAM until the next restart, the flash stays as "
+"it is. Please wait..."
+msgstr ""
+"Не встановлено, завантажується в ОЗП до наступного перезапуску, флеш-пам'ять "
+"залишається без змін. Будь ласка, зачекайте..."
+
+#: src/remote.c
 msgid "Installing into RAM"
 msgstr "Встановлення в ОЗП (RAM)"
 
+#: src/remote.c
 msgid "Remote Support could not be installed."
 msgstr "Не вдалося встановити віддалену підтримку."
 
+#: src/remote.c
 msgid "Remote Support cannot be started."
 msgstr "Не вдалося запустити віддалену підтримку."
 
-msgid "Start Remote Support? A supporter can then work on the receiver from the internet."
-msgstr "Запустити віддалену підтримку? Помічник зможе працювати з ресивером через інтернет."
+#: src/remote.c
+msgid ""
+"Start Remote Support? A supporter can then work on the receiver from the "
+"internet."
+msgstr ""
+"Запустити віддалену підтримку? Помічник зможе працювати з ресивером через "
+"інтернет."
 
+#: src/remote.c
 msgid "The Remote Support session ended."
 msgstr "Сесію віддаленої підтримки завершено."
 
+#: src/reset.c
+#, c-format
+msgid "%s cannot be saved: %s"
+msgstr "Не вдалося зберегти %s: %s"
+
+#: src/reset.c
+#, c-format
+msgid "%s cannot be created: %s"
+msgstr "Не вдалося створити %s: %s"
+
+#: src/reset.c
+#, c-format
+msgid "%s cannot be changed: %s"
+msgstr "Не вдалося змінити %s: %s"
+
+#: src/reset.c src/plugins.c src/repair.c
+#, c-format
+msgid "%s cannot be moved: %s"
+msgstr "Не вдалося перемістити %s: %s"
+
+#: src/reset.c
 msgid "Only the skin (all other settings stay)"
 msgstr "Тільки скін (всі інші налаштування залишаються)"
 
+#: src/reset.c
 msgid "Only the settings (channel lists and timers stay)"
 msgstr "Тільки налаштування (списки каналів та таймери залишаються)"
 
+#: src/reset.c
 msgid "Everything, including channel lists and timers"
 msgstr "Усе, включаючи списки каналів та таймери"
 
+#: src/reset.c
+#, c-format
+msgid ""
+"What should be reset? After the settings or everything, Enigma2 starts with "
+"the wizard, which offers to restore a backup. The files are kept in a folder "
+"next to %s, the network settings stay."
+msgstr ""
+"Що потрібно скинути? Після скидання налаштувань або всього Enigma2 "
+"запуститься з майстром налаштування, який запропонує відновити резервну "
+"копію. Файли зберігаються в папці поруч із %s, мережеві налаштування "
+"залишаються."
+
+#: src/reset.c
 msgid "Reset"
 msgstr "Скинути"
 
+#: src/reset.c
+msgid ""
+"Reset the skin now? Enigma2 then starts with its standard skin, all other "
+"settings stay. Your old settings are kept."
+msgstr ""
+"Скинути скін зараз? Enigma2 запуститься зі стандартним скіном, всі інші "
+"налаштування залишаться. Ваші старі налаштування буде збережено."
+
+#: src/reset.c
+msgid ""
+"Reset the settings now? Your channel lists and timers stay, all other "
+"settings start from the beginning. Your old settings are kept."
+msgstr ""
+"Скинути налаштування зараз? Ваші списки каналів і таймери залишаться, всі "
+"інші налаштування почнуться з нуля. Ваші старі налаштування буде збережено."
+
+#: src/reset.c
+msgid ""
+"Reset everything now? Enigma2 then starts like new, without channel lists "
+"and timers. Your old files are kept."
+msgstr ""
+"Скинути все зараз? Enigma2 запуститься як нова, без списків каналів і "
+"таймерів. Ваші старі файли буде збережено."
+
+#: src/reset.c
+#, c-format
+msgid "The skin was reset, the old settings are kept in %s."
+msgstr "Скін скинуто, старі налаштування збережено в %s."
+
+#: src/reset.c
+#, c-format
+msgid "The settings were reset, the old file is kept in %s."
+msgstr "Налаштування скинуто, старий файл збережено в %s."
+
+#: src/reset.c
+#, c-format
+msgid "The files of Enigma2 were reset, the old ones are kept in %s."
+msgstr "Файли Enigma2 скинуто, старі збережено в %s."
+
+#: src/reset.c
+msgid "Restart Enigma2 in the menu to start with the standard skin."
+msgstr "Перезапустіть Enigma2 в меню, щоб запустити її зі стандартним скіном."
+
+#: src/reset.c
+msgid "Restart Enigma2 in the menu to start with the wizard."
+msgstr ""
+"Перезапустіть Enigma2 в меню, щоб запустити її з майстром налаштування."
+
+#: src/flash.c
 msgid "Backup images"
 msgstr "Резервні копії іміджів"
 
+#: src/flash.c
 msgid "Local images"
 msgstr "Локальні іміджі"
 
+#: src/flash.c
+#, c-format
+msgid "%d image"
+msgid_plural "%d images"
+msgstr[0] "%d імідж"
+msgstr[1] "%d іміджі"
+msgstr[2] "%d іміджів"
+
+#: src/flash.c
+#, c-format
+msgid "Distribution: %s"
+msgstr "Дистрибутив: %s"
+
+#: src/flash.c
 msgid "No images found"
 msgstr "Іміджів не знайдено"
 
+#: src/flash.c
+#, c-format
+msgid "Loading the images of %s."
+msgstr "Завантаження іміджів %s."
+
+#: src/flash.c src/backup.c src/files.c src/crash.c src/slots.c src/repair.c
+#: src/update.c src/viewer.c
 msgid "Please wait..."
 msgstr "Будь ласка, зачекайте..."
 
+#: src/flash.c
 msgid "Looking for images on the media."
 msgstr "Пошук іміджів на носіях."
 
+#: src/flash.c
 msgid "Images"
 msgstr "Іміджі"
 
+#: src/flash.c
 msgid "Distribution"
 msgstr "Дистрибутив"
 
+#: src/flash.c
+msgid "Which distribution should the images come from?"
+msgstr "З якого дистрибутива мають бути іміджі?"
+
+#: src/flash.c
+#, c-format
+msgid "Downloading %s"
+msgstr "Завантаження %s"
+
+#: src/flash.c
+#, c-format
+msgid "%lld of %lld MB"
+msgstr "%lld з %lld МБ"
+
+#: src/flash.c
+#, c-format
+msgid "%lld MB"
+msgstr "%lld МБ"
+
+#: src/flash.c
+#, c-format
+msgid "Unzipping %s"
+msgstr "Розпакування %s"
+
+#: src/flash.c
 msgid "Check"
 msgstr "Перевірка"
 
+#: src/flash.c
+msgid "Please wait, ofgwrite checks the image..."
+msgstr "Будь ласка, зачекайте, ofgwrite перевіряє імідж..."
+
+#: src/flash.c
 msgid "the running image"
 msgstr "поточний імідж"
 
+#: src/flash.c
+#, c-format
+msgid "%s (%s on %s), the running image"
+msgstr "%s (%s на %s), поточний імідж"
+
+#: src/flash.c
+#, c-format
+msgid "%s (%s), the running image"
+msgstr "%s (%s), поточний імідж"
+
+#: src/flash.c
 msgid "Flashing finished, restart the receiver in the menu."
 msgstr "Прошивку завершено, перезапустіть ресивер через меню."
 
+#: src/flash.c
+#, c-format
 msgid "Flashing failed, see %s."
 msgstr "Помилка прошивки, див. %s."
 
+#: src/flash.c
+msgid "ofgwrite wrote nothing."
+msgstr "ofgwrite нічого не вивів."
+
+#: src/flash.c
 msgid "Flashing"
 msgstr "Прошивка"
 
+#: src/flash.c
+msgid "flashed too (kernel.img on the Dreamcard)"
+msgstr "також прошивається (kernel.img на Dreamcard)"
+
+#: src/flash.c
+msgid "flashed too (kernel.img in /boot)"
+msgstr "також прошивається (kernel.img у /boot)"
+
+#: src/flash.c
+msgid "flashed too, kernel A of all slots"
+msgstr "також прошивається, ядро A всіх слотів"
+
+#: src/flash.c
+#, c-format
+msgid "flashed too (%s)"
+msgstr "також прошивається (%s)"
+
+#: src/flash.c
+msgid "flashed too"
+msgstr "також прошивається"
+
+#: src/flash.c
 msgid "stays as it is"
 msgstr "залишається без змін"
 
+#: src/flash.c
 msgid "Image"
 msgstr "Імідж"
 
+#: src/flash.c
 msgid "Location"
 msgstr "Місцезнаходження"
 
+#: src/flash.c
 msgid "Slot"
 msgstr "Слот"
 
+#: src/flash.c
 msgid "Kernel"
 msgstr "Ядро"
 
+#: src/flash.c
 msgid "Command"
 msgstr "Команда"
 
+#: src/flash.c
 msgid "The check was successful"
 msgstr "Перевірка пройшла успішно"
 
+#: src/flash.c
 msgid "The check failed"
 msgstr "Перевірка не вдалася"
 
+#: src/flash.c
 msgid "Flash now"
 msgstr "Прошити зараз"
 
+#: src/flash.c
+msgid ""
+"Flash the image now? The running image is replaced and the receiver "
+"restarts. Do not switch it off while it flashes."
+msgstr ""
+"Прошити імідж зараз? Поточний імідж буде замінено, а ресивер "
+"перезапуститься. Не вимикайте його під час прошивки."
+
+#: src/flash.c
+msgid ""
+"Clean flash: all settings are lost, after the restart the most recent backup "
+"can be restored."
+msgstr ""
+"Чиста прошивка: всі налаштування буде втрачено, після перезапуску можна "
+"відновити останню резервну копію."
+
+#: src/flash.c
+msgid ""
+"The check only tests the image and writes nothing. After a successful check, "
+"OK starts flashing."
+msgstr ""
+"Перевірка лише тестує імідж і нічого не записує. Після успішної перевірки "
+"кнопка OK запускає прошивку."
+
+#: src/flash.c
+#, c-format
+msgid ""
+"There is not enough free space on %s, it needs %lld MB. YELLOW frees up "
+"space."
+msgstr ""
+"На %s недостатньо вільного місця, потрібно %lld МБ. ЖОВТИЙ звільняє місце."
+
+#: src/flash.c src/backup.c src/files.c
 msgid "Free up space"
 msgstr "Звільнити місце"
 
+#: src/flash.c
+#, c-format
+msgid "There is not enough free space on %s, it needs %lld MB."
+msgstr "На %s недостатньо вільного місця, потрібно %lld МБ."
+
+#: src/flash.c
+msgid "The image could not be downloaded."
+msgstr "Не вдалося завантажити імідж."
+
+#: src/flash.c
+msgid "The image could not be unzipped or holds no image for ofgwrite."
+msgstr "Не вдалося розпакувати імідж, або він не містить іміджу для ofgwrite."
+
+#: src/flash.c
+msgid "Loading the list of distributions."
+msgstr "Завантаження списку дистрибутивів."
+
+#: src/flash.c
 msgid "Close"
 msgstr "Закрити"
 
+#: src/flash.c
+msgid "The chosen image replaces the running image."
+msgstr "Вибраний імідж замінить поточний імідж."
+
+#: src/flash.c
+#, c-format
+msgid "The chosen image replaces the running image in slot %s (%s on %s)."
+msgstr "Вибраний імідж замінить поточний імідж у слоті %s (%s на %s)."
+
+#: src/flash.c
+#, c-format
+msgid "The chosen image replaces the running image in slot %s (%s)."
+msgstr "Вибраний імідж замінить поточний імідж у слоті %s (%s)."
+
+#: src/flash.c
+#, c-format
+msgid "%s%s Downloaded images are saved on the USB stick (%s/images)."
+msgstr "%s%s Завантажені іміджі зберігаються на USB-флешці (%s/images)."
+
+#: src/flash.c
+#, c-format
+msgid "%s%s Downloaded images are saved on the hard disk (%s/images)."
+msgstr "%s%s Завантажені іміджі зберігаються на жорсткому диску (%s/images)."
+
+#: src/flash.c
+msgid "The images of the distribution could not be loaded. "
+msgstr "Не вдалося завантажити список іміджів дистрибутива. "
+
+#: src/flash.c
+msgid "ofgwrite is not installed, an image cannot be flashed."
+msgstr "ofgwrite не встановлено, прошити імідж неможливо."
+
+#: src/flash.c
+msgid ""
+"Neither /media/hdd nor /media/usb is mounted, the image needs one of them. "
+"Please attach a USB stick or a hard disk."
+msgstr ""
+"Ні /media/hdd, ні /media/usb не змонтовано, для іміджу потрібен один із них. "
+"Будь ласка, підключіть USB-флешку або жорсткий диск."
+
+#: src/flash.c
+msgid "Looking for the running slot."
+msgstr "Пошук поточного слота."
+
+#: src/backup.c
+#, c-format
+msgid "%s\t%lld MB"
+msgstr "%s\t%lld МБ"
+
+#: src/backup.c
 msgid "Medium"
 msgstr "Носій"
 
+#: src/backup.c
 msgid "Free"
 msgstr "Вільно"
 
+#: src/backup.c
+#, c-format
+msgid ""
+"There is not enough free space on any medium. The backup needs about %lld "
+"MB. YELLOW frees up space on the chosen medium."
+msgstr ""
+"На жодному носії немає достатньо вільного місця. Для резервної копії "
+"потрібно приблизно %lld МБ. ЖОВТИЙ звільняє місце на вибраному носії."
+
+#: src/backup.c
+#, c-format
+msgid ""
+"Saves the running image as a zip file, which Flash online/local can flash "
+"again. It needs about %lld MB. Where should it be saved?"
+msgstr ""
+"Зберігає поточний імідж як zip-файл, який можна знову прошити через "
+"«Прошивка онлайн/локально». Потрібно приблизно %lld МБ. Куди його зберегти?"
+
+#: src/backup.c
 msgid "Back up"
 msgstr "Зберегти копію"
 
-msgid "The backup failed"
-msgstr "Помилка створення резервної копії"
+#: src/backup.c
+msgid "Cancel the backup? What is done so far is deleted."
+msgstr ""
+"Скасувати створення резервної копії? Усе, що вже створено, буде видалено."
 
+#: src/backup.c
+msgid "Measuring the running image."
+msgstr "Визначення розміру поточного іміджу."
+
+#: src/backup.c
+msgid "No medium is mounted, the backup needs a USB stick or a hard disk."
+msgstr ""
+"Немає змонтованих носіїв, для резервної копії потрібна USB-флешка або "
+"жорсткий диск."
+
+#: src/backup.c
+msgid "The backup cannot be prepared."
+msgstr "Не вдалося підготувати резервну копію."
+
+#: src/backup.c src/repair.c src/update.c
+msgid "Please wait, do not switch off the receiver..."
+msgstr "Будь ласка, зачекайте, не вимикайте ресивер..."
+
+#: src/backup.c
+#, c-format
+msgid "The backup is saved as %s/images/%s."
+msgstr "Резервну копію збережено як %s/images/%s."
+
+#: src/backup.c
+msgid "The backup was cancelled."
+msgstr "Створення резервної копії скасовано."
+
+#: src/backup.c
+msgid "The backup failed."
+msgstr "Помилка створення резервної копії."
+
+#: src/files.c
+msgid "Measuring the folders and files."
+msgstr "Визначення розміру папок і файлів."
+
+#: src/files.c
+msgid "This folder is empty."
+msgstr "Ця папка порожня."
+
+#: src/files.c
+#, c-format
+msgid ""
+"%s\n"
+"Free %s, needed %s. That is enough now."
+msgstr ""
+"%s\n"
+"Вільно %s, потрібно %s. Тепер місця достатньо."
+
+#: src/files.c
+#, c-format
+msgid ""
+"%s\n"
+"Free %s, needed %s."
+msgstr ""
+"%s\n"
+"Вільно %s, потрібно %s."
+
+#: src/files.c
+#, c-format
+msgid ""
+"%s\n"
+"Free %s."
+msgstr ""
+"%s\n"
+"Вільно %s."
+
+#: src/files.c src/plugins.c
+msgid "Name"
+msgstr "Назва"
+
+#: src/files.c
+msgid "Delete"
+msgstr "Видалити"
+
+#: src/files.c
+#, c-format
+msgid "Delete the folder %s with everything in it (%s)? This cannot be undone."
+msgstr "Видалити папку %s з усім її вмістом (%s)? Цю дію не можна скасувати."
+
+#: src/files.c
+#, c-format
+msgid "Delete %s (%s)? This cannot be undone."
+msgstr "Видалити %s (%s)? Цю дію не можна скасувати."
+
+#: src/files.c
 msgid "Deleting..."
 msgstr "Видалення..."
 
+#: src/files.c
+#, c-format
+msgid "%s cannot be deleted completely: %s"
+msgstr "Не вдалося повністю видалити %s: %s"
+
+#: src/crash.c
 msgid "Crash report"
 msgstr "Звіт про збій"
 
+#: src/crash.c
 msgid "Crash log only"
 msgstr "Тільки лог збою"
 
+#: src/crash.c
+msgid "Crash log and more details (recommended)"
+msgstr "Лог збою та докладніша інформація (рекомендовано)"
+
+#: src/crash.c src/viewer.c
 msgid "Confirm"
 msgstr "Підтвердити"
 
+#. TRANSLATORS: %s is the distribution, e.g. OpenATV.
+#: src/crash.c
+#, c-format
+msgid ""
+"Which information should be sent to the %s ticket system? You see everything "
+"before it is sent."
+msgstr ""
+"Яку інформацію надіслати в тікет-систему %s? Ви побачите все перед "
+"відправкою."
+
+#: src/crash.c
+msgid ""
+"Crash reports are not installed. The CrashReporter plugin provides them."
+msgstr "Звіти про збої не встановлено. Їх надає плагін CrashReporter."
+
+#: src/crash.c
+msgid "crashreporter cannot be started."
+msgstr "Не вдалося запустити crashreporter."
+
+#: src/crash.c
+msgid "Sending the crash report."
+msgstr "Надсилання звіту про збій."
+
+#: src/crash.c
+msgid "Preparing the crash report."
+msgstr "Підготовка звіту про збій."
+
+#: src/crash.c
+#, c-format
+msgid ""
+"Tracking number: %s\n"
+"\n"
+"Scan the QR code or open the link on a phone or PC. Sign in and describe "
+"what happened, so the developers can help. The report stays open for 48 "
+"hours."
+msgstr ""
+"Номер відстеження: %s\n"
+"\n"
+"Відскануйте QR-код або відкрийте посилання на телефоні чи ПК. Увійдіть і "
+"опишіть, що сталося, щоб розробники могли допомогти. Звіт залишається "
+"відкритим протягом 48 годин."
+
+#: src/crash.c
+msgid "The crash report was not sent."
+msgstr "Звіт про збій не надіслано."
+
+#: src/console.c src/viewer.c
 msgid "Yes"
 msgstr "Так"
 
+#: src/console.c src/viewer.c
 msgid "No"
 msgstr "Ні"
 
+#: src/console.c
+msgid "Answer"
+msgstr "Відповісти"
+
+#: src/slots.c
+msgid "Loading the multiboot selector from GitHub."
+msgstr "Завантаження селектора мультизавантаження з GitHub."
+
+#: src/slots.c
+msgid "Looking for the newest release..."
+msgstr "Пошук найновішого релізу..."
+
+#: src/slots.c
+msgid "Looking for the images in the slots."
+msgstr "Пошук іміджів у слотах."
+
+#: src/slots.c
 msgid "Boot"
 msgstr "Завантажити"
 
+#: src/slots.c
+#, c-format
+msgid "Slot %s: %s"
+msgstr "Слот %s: %s"
+
+#: src/slots.c
+msgid "Which slot should the receiver start?"
+msgstr "Який слот має запустити ресивер?"
+
+#: src/slots.c
+msgid ""
+"The multiboot selector could not be loaded from GitHub. The receiver needs a "
+"network connection for it."
+msgstr ""
+"Не вдалося завантажити селектор мультизавантаження з GitHub. Для цього "
+"ресиверу потрібне підключення до мережі."
+
+#: src/slots.c
+msgid "The slots could not be read."
+msgstr "Не вдалося прочитати слоти."
+
+#: src/slots.c
+msgid "There is no slot to boot."
+msgstr "Немає слота для завантаження."
+
+#: src/slots.c
+msgid "Switching to the slot."
+msgstr "Перемикання на слот."
+
+#: src/slots.c
+msgid "The slot could not be switched."
+msgstr "Не вдалося перемкнути слот."
+
+#: src/plugins.c src/repair.c
+msgid "Enigma2 system files"
+msgstr "Системні файли Enigma2"
+
+#: src/plugins.c
 msgid "Plugin"
 msgstr "Плагін"
 
+#: src/plugins.c
 msgid "System plugin"
 msgstr "Системний плагін"
 
+#: src/plugins.c
+#, c-format
+msgid "%s cannot be written: %s"
+msgstr "Не вдалося записати %s: %s"
+
+#: src/plugins.c
+msgid "Stopped responding while loading"
+msgstr "Перестав відповідати під час завантаження"
+
+#: src/plugins.c
+msgid "Python error while loading"
+msgstr "Помилка Python під час завантаження"
+
+#: src/plugins.c
+#, c-format
+msgid "Crashed while loading (%s)"
+msgstr "Збій під час завантаження (%s)"
+
+#: src/plugins.c
+msgid "Crashed while loading"
+msgstr "Збій під час завантаження"
+
+#: src/plugins.c
+#, c-format
+msgid "Needed by %.63s"
+msgstr "Потрібен для %.63s"
+
+#: src/plugins.c
+#, c-format
+msgid "Needs %s (%s), which is disabled"
+msgstr "Потребує %s (%s), який вимкнено"
+
+#: src/plugins.c
+#, c-format
+msgid "Failed to load: %.140s"
+msgstr "Не вдалося завантажити: %.140s"
+
+#: src/plugins.c
 msgid "unknown error"
 msgstr "невідома помилка"
 
+#: src/plugins.c
+msgid "In the traceback of the crash"
+msgstr "У трасуванні (traceback) збою"
+
+#: src/plugins.c
+#, c-format
+msgid "%s is there twice, remove one of them first."
+msgstr "%s є двічі, спочатку видаліть один із них."
+
+#: src/plugins.c
+#, c-format
+msgid " and %d more"
+msgid_plural " and %d more"
+msgstr[0] " і ще %d"
+msgstr[1] " і ще %d"
+msgstr[2] " і ще %d"
+
+#: src/plugins.c
+msgid "Disable permanently"
+msgstr "Вимкнути постійно"
+
+#: src/plugins.c
 msgid "Enable"
 msgstr "Увімкнути"
 
+#: src/plugins.c
+msgid "Disable temporarily"
+msgstr "Вимкнути тимчасово"
+
+#: src/plugins.c
 msgid "Disable"
 msgstr "Вимкнути"
 
+#: src/plugins.c
+#, c-format
+msgid "%d foreign file"
+msgid_plural "%d foreign files"
+msgstr[0] "%d сторонній файл"
+msgstr[1] "%d сторонні файли"
+msgstr[2] "%d сторонніх файлів"
+
+#: src/plugins.c
+#, c-format
+msgid "%d changed file"
+msgid_plural "%d changed files"
+msgstr[0] "%d змінений файл"
+msgstr[1] "%d змінені файли"
+msgstr[2] "%d змінених файлів"
+
+#: src/plugins.c
 msgid "System"
 msgstr "Система"
 
+#: src/plugins.c src/repair.c
 msgid "Repair"
 msgstr "Відновити"
 
+#: src/plugins.c
+msgid ""
+"A file of Enigma2 that was changed after it was installed caused the "
+"problem. Repair the system files of Enigma2 in the first row."
+msgstr ""
+"Проблему спричинив файл Enigma2, змінений після встановлення. Відновіть "
+"системні файли Enigma2 у першому рядку."
+
+#: src/plugins.c
+msgid ""
+"A file that a skin or add-on put into the folders of Enigma2 caused the "
+"problem. Repair the system files of Enigma2 in the first row."
+msgstr ""
+"Проблему спричинив файл, який скін або доповнення помістили в папки Enigma2. "
+"Відновіть системні файли Enigma2 у першому рядку."
+
+#: src/plugins.c
+msgid ""
+"The plugin that caused the problem is marked. Changes take effect when "
+"Enigma2 starts again."
+msgid_plural ""
+"The plugins that caused the problem are marked. Changes take effect when "
+"Enigma2 starts again."
+msgstr[0] ""
+"Плагін, який спричинив проблему, позначено. Зміни набудуть чинності під час "
+"наступного запуску Enigma2."
+msgstr[1] ""
+"Плагіни, які спричинили проблему, позначено. Зміни набудуть чинності під час "
+"наступного запуску Enigma2."
+msgstr[2] ""
+"Плагіни, які спричинили проблему, позначено. Зміни набудуть чинності під час "
+"наступного запуску Enigma2."
+
+#: src/plugins.c
+msgid ""
+"No plugin caused the problem, Enigma2 itself is affected. Disabling plugins "
+"does not help here, repairing the system files of Enigma2 in the first row, "
+"a software update or flashing an image can."
+msgstr ""
+"Жоден плагін не спричинив проблему, проблема в самій Enigma2. Вимкнення "
+"плагінів тут не допоможе, але може допомогти відновлення системних файлів "
+"Enigma2 у першому рядку, оновлення ПЗ або прошивка іміджу."
+
+#: src/plugins.c
+msgid ""
+"The first row restores the original files of Enigma2, the plugins below are "
+"disabled and enabled. Changes take effect when Enigma2 starts again."
+msgstr ""
+"Перший рядок відновлює оригінальні файли Enigma2, плагіни нижче можна "
+"вимикати та вмикати. Зміни набудуть чинності під час наступного запуску "
+"Enigma2."
+
+#: src/plugins.c
+msgid ""
+"Plugins disabled temporarily are enabled again when the receiver restarts."
+msgstr ""
+"Тимчасово вимкнені плагіни знову ввімкнуться після перезапуску ресивера."
+
+#: src/plugins.c
 msgid "Type"
 msgstr "Тип"
 
+#: src/plugins.c
 msgid "Problem"
 msgstr "Проблема"
 
+#: src/plugins.c
+#, c-format
+msgid "%s (temporarily)"
+msgstr "%s (тимчасово)"
+
+#: src/plugins.c
+#, c-format
+msgid "%s (disabled)"
+msgstr "%s (вимкнено)"
+
+#: src/plugins.c
+#, c-format
+msgid "%s (%d disabled)"
+msgid_plural "%s (%d disabled)"
+msgstr[0] "%s (%d вимкнено)"
+msgstr[1] "%s (%d вимкнено)"
+msgstr[2] "%s (%d вимкнено)"
+
+#: src/plugins.c
+msgid "Checking what uses it..."
+msgstr "Перевірка, що його використовує..."
+
+#: src/plugins.c
+#, c-format
+msgid ""
+"%s is used by %s.\n"
+"\n"
+"They will not load while it is disabled. Disable anyway?"
+msgstr ""
+"%s використовують: %s.\n"
+"\n"
+"Вони не завантажаться, поки його вимкнено. Усе одно вимкнути?"
+
+#: src/plugins.c
+msgid "Checking the plugins and the system files..."
+msgstr "Перевірка плагінів і системних файлів..."
+
+#: src/repair.c
+msgid ""
+"This file does not belong to any installed package. A skin or add-on put it "
+"into the folders of Enigma2, where it can replace a file of Enigma2. The "
+"repair moves it aside and installs Enigma2 again from the feed, you are "
+"asked before."
+msgid_plural ""
+"These files do not belong to any installed package. A skin or add-on put "
+"them into the folders of Enigma2, where they can replace files of Enigma2. "
+"The repair moves them aside and installs Enigma2 again from the feed, you "
+"are asked before."
+msgstr[0] ""
+"Цей файл не належить жодному встановленому пакету. Скін або доповнення "
+"помістили його в папки Enigma2, де він може замінити файл Enigma2. "
+"Відновлення перенесе його вбік та інсталює Enigma2 заново з фіда після "
+"вашого підтвердження."
+msgstr[1] ""
+"Ці файли не належать жодному встановленому пакету. Скін або доповнення "
+"помістили їх у папки Enigma2, де вони можуть замінити файли Enigma2. "
+"Відновлення перенесе їх убік та інсталює Enigma2 заново з фіда після вашого "
+"підтвердження."
+msgstr[2] ""
+"Ці файли не належать жодному встановленому пакету. Скін або доповнення "
+"помістили їх у папки Enigma2, де вони можуть замінити файли Enigma2. "
+"Відновлення перенесе їх убік та інсталює Enigma2 заново з фіда після вашого "
+"підтвердження."
+
+#: src/repair.c
+msgid ""
+"This file of Enigma2 was changed after it was installed, e.g. by a file of a "
+"skin or add-on. The repair installs Enigma2 again from the feed, which "
+"restores it, you are asked before."
+msgid_plural ""
+"These files of Enigma2 were changed after it was installed, e.g. by a file "
+"of a skin or add-on. The repair installs Enigma2 again from the feed, which "
+"restores them, you are asked before."
+msgstr[0] ""
+"Цей файл Enigma2 було змінено після встановлення, наприклад файлом скіна або "
+"доповнення. Відновлення інсталює Enigma2 заново з фіда після вашого "
+"підтвердження та поверне оригінальний файл."
+msgstr[1] ""
+"Ці файли Enigma2 було змінено після встановлення, наприклад файлом скіна або "
+"доповнення. Відновлення інсталює Enigma2 заново з фіда після вашого "
+"підтвердження та поверне оригінальні файли."
+msgstr[2] ""
+"Ці файли Enigma2 було змінено після встановлення, наприклад файлом скіна або "
+"доповнення. Відновлення інсталює Enigma2 заново з фіда після вашого "
+"підтвердження та поверне оригінальні файли."
+
+#: src/repair.c
+msgid ""
+"No foreign files were found. The repair installs Enigma2 again from the "
+"feed, which restores its original files, you are asked before."
+msgstr ""
+"Сторонніх файлів не знайдено. Відновлення інсталює Enigma2 заново з фіда "
+"після вашого підтвердження та поверне її оригінальні файли."
+
+#: src/repair.c
+msgid "Changed files of Enigma2, installing it again restores them:"
+msgstr "Змінені файли Enigma2, повторна інсталяція відновить їх:"
+
+#: src/repair.c
+#, c-format
+msgid "%s, %d foreign file"
+msgid_plural "%s, %d foreign files"
+msgstr[0] "%s, %d сторонній файл"
+msgstr[1] "%s, %d сторонні файли"
+msgstr[2] "%s, %d сторонніх файлів"
+
+#: src/repair.c
+#, c-format
+msgid "%s, %d changed file"
+msgid_plural "%s, %d changed files"
+msgstr[0] "%s, %d змінений файл"
+msgstr[1] "%s, %d змінені файли"
+msgstr[2] "%s, %d змінених файлів"
+
+#: src/repair.c
+#, c-format
+msgid ""
+"The feed has Enigma2 %s, installed is %s. The repair installs it without the "
+"other packages, the software update updates all of them. Repair anyway?"
+msgstr ""
+"У фіді є Enigma2 %s, встановлено %s. Відновлення встановить її без інших "
+"пакетів, а оновлення ПЗ оновить їх усі. Усе одно відновити?"
+
+#: src/repair.c
+#, c-format
+msgid "Install Enigma2 %s again from the feed now?"
+msgstr "Інсталювати Enigma2 %s заново з фіда зараз?"
+
+#: src/repair.c
+msgid "The foreign file is moved aside first."
+msgid_plural "The foreign files are moved aside first."
+msgstr[0] "Сторонній файл спочатку буде перенесено вбік."
+msgstr[1] "Сторонні файли спочатку буде перенесено вбік."
+msgstr[2] "Сторонні файли спочатку буде перенесено вбік."
+
+#: src/repair.c src/update.c
+msgid "Updating the package lists"
+msgstr "Оновлення списків пакетів"
+
+#: src/repair.c
+msgid ""
+"The package lists could not be updated, nothing was changed. The repair "
+"needs the feed."
+msgstr ""
+"Не вдалося оновити списки пакетів, нічого не змінено. Для відновлення "
+"потрібен фід."
+
+#: src/repair.c
+msgid "Installing Enigma2 again"
+msgstr "Повторна інсталяція Enigma2"
+
+#: src/repair.c
+#, c-format
+msgid ""
+"Enigma2 is installed again, the foreign files are in %s. Restart Enigma2 in "
+"the menu."
+msgstr ""
+"Enigma2 інстальовано заново, сторонні файли знаходяться в %s. Перезапустіть "
+"Enigma2 в меню."
+
+#: src/repair.c
+msgid "Enigma2 is installed again. Restart Enigma2 in the menu."
+msgstr "Enigma2 інстальовано заново. Перезапустіть Enigma2 в меню."
+
+#: src/repair.c
+msgid "Enigma2 could not be installed again."
+msgstr "Не вдалося інсталювати Enigma2 заново."
+
+#: src/update.c
 msgid "feed status unknown"
 msgstr "статус фіда невідомий"
 
+#: src/update.c
 msgid "feed disabled"
 msgstr "фід вимкнено"
 
+#: src/update.c
 msgid "feed unstable"
 msgstr "фід нестабільний"
 
+#: src/update.c
 msgid "feed stable"
 msgstr "фід стабільний"
 
+#: src/update.c
+#, c-format
+msgid "Warning: more than %d packages, flashing a new image is safer."
+msgstr "Увага: понад %d пакетів, безпечніше прошити новий імідж."
+
+#: src/update.c
+#, c-format
+msgid "%d package"
+msgid_plural "%d packages"
+msgstr[0] "%d пакет"
+msgstr[1] "%d пакети"
+msgstr[2] "%d пакетів"
+
+#: src/update.c
 msgid "Package"
 msgstr "Пакет"
 
+#: src/update.c
 msgid "Installed"
 msgstr "Встановлено"
 
+#: src/update.c
 msgid "New"
 msgstr "Новий"
 
+#: src/update.c
 msgid "Update now"
 msgstr "Оновити зараз"
 
+#: src/update.c
+msgid "Checking the status of the feed."
+msgstr "Перевірка статусу фіда."
+
+#: src/update.c
+msgid ""
+"The feed of this image is being updated or is disabled right now. Please try "
+"the update again later."
+msgstr ""
+"Фід цього іміджу зараз оновлюється або вимкнений. Будь ласка, спробуйте "
+"оновити пізніше."
+
+#: src/update.c
+msgid "The package lists could not be updated."
+msgstr "Не вдалося оновити списки пакетів."
+
+#: src/update.c
+msgid "Looking for updates."
+msgstr "Пошук оновлень."
+
+#: src/update.c
+msgid "There are no updates available."
+msgstr "Немає доступних оновлень."
+
+#: src/update.c
 msgid "Updating"
 msgstr "Оновлення"
 
+#: src/update.c
+msgid "The update is finished, restart the receiver in the menu."
+msgstr "Оновлення завершено, перезапустіть ресивер через меню."
+
+#: src/update.c
+#, c-format
+msgid "The update failed, see %s."
+msgstr "Помилка оновлення, див. %s."
+
+#: src/about.c
+msgid "The license is empty."
+msgstr "Текст ліцензії порожній."
+
+#: src/about.c
+msgid "Free software under the GPLv3. OK shows the full license of each part."
+msgstr ""
+"Вільне ПЗ під ліцензією GPLv3. OK показує повну ліцензію кожної частини."
+
+#: src/about.c
 msgid "Component"
 msgstr "Компонент"
 
+#: src/about.c
 msgid "Part"
 msgstr "Частина"
 
+#: src/about.c
 msgid "License"
 msgstr "Ліцензія"
 
+#: src/ui.c
 msgid "Error"
 msgstr "Помилка"
 
+#: src/ui.c
 msgid "ERROR"
 msgstr "ПОМИЛКА"
 
+#: include/licenses.h
 msgid "this application"
 msgstr "цей додаток"
 
+#: include/licenses.h
 msgid "the graphics library"
 msgstr "графічна бібліотека"
 
+#: include/licenses.h
+msgid "by Project Nayuki, part of LVGL"
+msgstr "від Project Nayuki, частина LVGL"
+
+#: include/licenses.h
 msgid "the font"
 msgstr "шрифт"
 
+#: include/licenses.h
 msgid "the icons"
 msgstr "іконки"
 
+#: plugin/plugin.py
 msgid "Recovery Manager"
 msgstr "Менеджер відновлення"
 
+#: plugin/plugin.py
+msgid "Enigma2 stops and the Open Recovery Manager starts instead. Continue?"
+msgstr ""
+"Enigma2 зупиниться, а замість неї запуститься Open Recovery Manager. "
+"Продовжити?"
+
+#: plugin/plugin.py
+msgid "Restarts Enigma2 into the Open Recovery Manager."
+msgstr "Перезапускає Enigma2 в Open Recovery Manager."
